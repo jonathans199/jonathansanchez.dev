@@ -29,9 +29,16 @@ npm run lint
 | `src/app/globals.css` | Tokens. Colours are CSS variables (`--accent`, `--accent-2`, ...) exposed as `bg-accent`, `text-muted`, etc. |
 | `src/lib/site.ts` | Site name, URL, nav, social links, colour schemes |
 | `src/lib/drums.ts` | Shared Web Audio drum engine. Browser only; call `startAudio()` from a user gesture |
-| `src/components/` | `Dock`, `SiteFooter`, `ColorPicker`, `PageStub` |
+| `src/components/` | `Dock`, `SiteFooter`, `ColorPicker`, `PageStub`; `projects/` holds the archive row, cover, tech pill and type filter |
 | `next.config.ts` | Permanent redirects for old URLs |
-| `data/*.js` | Old content, still to be moved into the new content model (phase 2) |
+| `content/projects/<slug>.md` | One file per project: YAML front matter plus an optional longer story in Markdown. The file name is the URL |
+| `content/tech.ts` | Technologies that get a `/tech/<slug>` page. Tech names in projects that are not listed here show as plain labels |
+| `src/lib/projects.ts` | Loads and validates projects at build time; a bad field or missing image fails the build with the file name |
+| `data/*.js` | Old content; blog and community still to move (projects are done) |
+
+## Adding a project
+
+`npm run new:project` asks six questions and writes the file. Optional fields: `tagline`, `image` (path in `public/`), `features`, `links` (`live`, `ios`, `android`, `github`, `npm`), `role`, `privateCode`, and `featured: <n>` to show it in "Selected" at position n. Types: Mobile app, Web app, E-commerce, Website, Open source, Design.
 
 ## Rules
 

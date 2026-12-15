@@ -1,8 +1,32 @@
 import type { Metadata } from "next";
-import { PageStub } from "@/components/PageStub";
+import Link from "next/link";
+import { DrumMachine } from "@/components/drum-machine/DrumMachine";
+import "@/components/drum-machine/drum-machine.css";
 
-export const metadata: Metadata = { title: "Drum machine" };
+export const metadata: Metadata = {
+  title: "Drum machine",
+  description: "Make a beat on a free 80s drum machine in your browser. Nine synthesised drums, swing, gated reverb and shareable patterns.",
+};
 
 export default function Page() {
-  return <PageStub title="Drum machine" note="The 80s drum machine moves over in phase 5." />;
+  return (
+    <main id="main" className="dm">
+      <header className="dm-head">
+        <Link className="who" href="/">Jonathan Sanchez</Link>
+        <h1>Make a beat.</h1>
+        <p>An 80s drum machine that runs in your browser. Pick a pattern, tap the pads, and send your beat to a friend.</p>
+      </header>
+
+      <DrumMachine />
+
+      <section className="dm-about">
+        <h2>No samples.<br />Just math.</h2>
+        <div>
+          <p>Every drum is made live in your browser, the way 80s machines made them: oscillators, filtered noise and a short, hard-cut reverb on the snare.</p>
+          <p>I play drums in Notorious, a Duran Duran tribute band, and lead engineering teams the rest of the week. This is where the two meet.</p>
+          <Link className="pill" href="/">Meet Jonathan</Link>
+        </div>
+      </section>
+    </main>
+  );
 }
