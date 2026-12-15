@@ -58,7 +58,7 @@ export default async function ProjectPage({ params }: PageProps<"/projects/[slug
 
       <header className="mt-8 grid gap-8 lg:grid-cols-12 lg:items-end">
         <div className="lg:col-span-8">
-          <p className="font-pixel text-2xl tracking-[0.15em] text-accent uppercase">{[p.year, p.type, p.role].filter(Boolean).join(" · ")}</p>
+          <p className="font-pixel text-2xl tracking-[0.15em] text-accent uppercase">{[p.year, p.type, p.role, p.collaboration && "Collaboration"].filter(Boolean).join(" · ")}</p>
           <h1 className="mt-3 font-display text-[clamp(52px,9vw,150px)] leading-[0.88] font-extrabold tracking-[-0.045em]">{p.title}</h1>
           {p.tagline && <p className="mt-4 text-[clamp(20px,2vw,30px)] text-paper/80">{p.tagline}</p>}
         </div>
@@ -88,6 +88,7 @@ export default async function ProjectPage({ params }: PageProps<"/projects/[slug
             {p.year && (<div><dt className="text-sm text-muted">Year</dt><dd className="mt-1 font-display text-2xl tabular-nums">{p.year}</dd></div>)}
             <div><dt className="text-sm text-muted">Type</dt><dd className="mt-1 font-display text-2xl">{p.type}</dd></div>
             {p.role && (<div><dt className="text-sm text-muted">Role</dt><dd className="mt-1 font-display text-2xl">{p.role}</dd></div>)}
+            {p.collaboration && (<div><dt className="text-sm text-muted">Team</dt><dd className="mt-1 font-display text-2xl"><Link href="/collaborations" className="hover:text-accent">{p.partner ? `With ${p.partner}` : "Collaboration"}</Link></dd></div>)}
             <div><dt className="text-sm text-muted">Code</dt><dd className="mt-1 font-display text-2xl">{p.links?.github ? "Public" : p.privateCode ? "Private" : "Not listed"}</dd></div>
           </dl>
           <h2 className="mt-8 mb-3 text-sm text-muted">Built with</h2>

@@ -8,6 +8,7 @@ import { HeroPads } from "@/components/home/HeroPads";
 import { Proof, type Stat } from "@/components/home/Proof";
 import { Belt } from "@/components/home/Belt";
 import { Wordmark } from "@/components/home/Wordmark";
+import { ContactForm } from "@/components/contact/ContactForm";
 import "./home.css";
 
 const stats: Stat[] = [
@@ -93,8 +94,15 @@ export default function Home() {
 
       <section className="end" id="contact">
         <h2>Need someone to <br />set the tempo?</h2>
-        <p>Tell me what you&apos;re building and where the team is stuck.</p>
-        <a className="pill" href="https://www.linkedin.com/in/jonathansanchez199/" rel="me noopener">Message me on LinkedIn</a>
+        <div className="reach">
+          <p>Tell me what you&apos;re building and where the team is stuck.</p>
+          <div>
+            <ContactForm />
+            <p className="alt">
+              Prefer LinkedIn? <a href="https://www.linkedin.com/in/jonathansanchez199/" rel="me noopener">Message me there</a>
+            </p>
+          </div>
+        </div>
         <Wordmark text="SANCHEZ" />
       </section>
     </main>

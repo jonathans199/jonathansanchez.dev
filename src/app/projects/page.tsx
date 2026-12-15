@@ -70,9 +70,12 @@ export default function ProjectsPage() {
       <section aria-labelledby="everything" className="mt-[16vh]">
         <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
           <h2 id="everything" className="font-display text-[clamp(44px,6vw,96px)] leading-none font-extrabold tracking-[-0.04em]">Everything</h2>
-          <Link href="/tech" className="text-muted underline-offset-4 hover:text-accent hover:underline">Browse by technology →</Link>
+          <div className="flex gap-6">
+            <Link href="/collaborations" className="text-muted underline-offset-4 hover:text-accent hover:underline">Collaborations →</Link>
+            <Link href="/tech" className="text-muted underline-offset-4 hover:text-accent hover:underline">Browse by technology →</Link>
+          </div>
         </div>
-        <TypeFilter options={counts} total={projects.length}>
+        <TypeFilter options={counts} total={projects.length} collabs={projects.filter((p) => p.collaboration).length}>
           <ul data-archive className="border-t border-line">
             {projects.map((p) => (
               <ArchiveRow key={p.slug} p={p} />

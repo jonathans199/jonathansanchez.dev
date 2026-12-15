@@ -29,16 +29,22 @@ npm run lint
 | `src/app/globals.css` | Tokens. Colours are CSS variables (`--accent`, `--accent-2`, ...) exposed as `bg-accent`, `text-muted`, etc. |
 | `src/lib/site.ts` | Site name, URL, nav, social links, colour schemes |
 | `src/lib/drums.ts` | Shared Web Audio drum engine. Browser only; call `startAudio()` from a user gesture |
-| `src/components/` | `Dock`, `SiteFooter`, `ColorPicker`, `PageStub`; `projects/` holds the archive row, cover, tech pill and type filter |
+| `src/components/` | `Dock`, `SiteFooter`, `ColorPicker`; `home/`, `drum-machine/` and `contact/` hold page parts; `projects/` holds the archive row, cover, tech pill and type filter |
 | `next.config.ts` | Permanent redirects for old URLs |
 | `content/projects/<slug>.md` | One file per project: YAML front matter plus an optional longer story in Markdown. The file name is the URL |
 | `content/tech.ts` | Technologies that get a `/tech/<slug>` page. Tech names in projects that are not listed here show as plain labels |
 | `src/lib/projects.ts` | Loads and validates projects at build time; a bad field or missing image fails the build with the file name |
-| `data/*.js` | Old content; blog and community still to move (projects are done) |
+| `content/blog/<slug>.md` | One file per post; code is highlighted at build time with Shiki. Images must be real files in `public/` |
+| `content/experience.ts` | Jobs for the home sequencer and `/experience` |
+| `src/app/api/contact/route.ts` | Contact form: Turnstile check, then Resend. Needs `RESEND_API_KEY`, `CF_TURNSTILE_SECRET_KEY`, `NEXT_PUBLIC_CF_TURNSTILE_SITE_KEY` |
 
 ## Adding a project
 
-`npm run new:project` asks six questions and writes the file. Optional fields: `tagline`, `image` (path in `public/`), `features`, `links` (`live`, `ios`, `android`, `github`, `npm`), `role`, `privateCode`, and `featured: <n>` to show it in "Selected" at position n. Types: Mobile app, Web app, E-commerce, Website, Open source, Design.
+`npm run new:project` asks six questions and writes the file. Optional fields: `tagline`, `image` (path in `public/`), `features`, `links` (`live`, `ios`, `android`, `github`, `npm`), `role`, `privateCode`, `collaboration: true` (lists it on /collaborations) with optional `partner: "<team>"`, and `featured: <n>` to show it in "Selected" at position n. Types: Mobile app, Web app, E-commerce, Website, Open source, Design.
+
+## Adding a post
+
+`npm run new:post` asks for a title, description and tags and writes the file with today's date. Optional fields: `mediumUrl`, `image`.
 
 ## Rules
 

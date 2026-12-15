@@ -1,7 +1,7 @@
 ---
 title: "Walky"
 type: "Mobile app"
-role: "Contributor"
+collaboration: true
 summary: "College social networking app helping students connect, discover campus events, join clubs, and build meaningful friendships."
 tech:
   - "React Native"

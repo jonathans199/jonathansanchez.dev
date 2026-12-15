@@ -1,7 +1,7 @@
 ---
 title: "Imagynate"
 type: "Mobile app"
-role: "Contributor"
+collaboration: true
 summary: "Photo management app to favorite based on geolocation and managed personalized albums."
 tech:
   - "React Native"

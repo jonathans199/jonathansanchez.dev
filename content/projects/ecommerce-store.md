@@ -1,7 +1,7 @@
 ---
 title: "E-commerce store"
 type: "E-commerce"
-role: "Contributor"
+collaboration: true
 summary: "Ecommerce Shopping application using NEXTJS and TAILWINDCSS"
 tech:
   - "Next.js"

@@ -17,6 +17,8 @@ const schema = z.strictObject({
   year: z.number().int().min(1995).max(2100).optional(),
   type: z.enum(PROJECT_TYPES),
   role: z.string().optional(),
+  collaboration: z.boolean().optional(),
+  partner: z.string().optional(),
   summary: z.string().min(20),
   tech: z.array(z.string().min(1)).min(1),
   image: z.string().startsWith("/").optional(),
@@ -35,7 +37,7 @@ let cache: Project[] | null = null;
 
 /** All projects, newest first; fails the build with a clear message if a file is invalid. */
 export function getProjects(): Project[] {
-  if (cache) return cache;
+  if (cache && process.env.NODE_ENV === "production") return cache; // dev re-reads so edits show without a restart
   const files = fs.readdirSync(DIR).filter((f) => f.endsWith(".md"));
   const list = files.map((file) => {
     const slug = file.replace(/\.md$/, "");

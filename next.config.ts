@@ -5,7 +5,7 @@ const moved: [string, string][] = [
   ["/work", "/projects"],
   ["/talks", "/community"],
   ["/tv", "/"],
-  ["/contributions", "/projects"],
+  ["/contributions", "/collaborations"],
   ["/packages", "/projects/react-native-image-gallery-swiper"],
   ["/tutorials", "/blog"],
   ["/JonathanSanchez-FullStack-and-Mobile-SoftwareEngineer-Resume-2023.pdf", "/jonathan-sanchez-resume.pdf"],

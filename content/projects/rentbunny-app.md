@@ -1,7 +1,7 @@
 ---
 title: "RentBunny"
 type: "Mobile app"
-role: "Contributor"
+collaboration: true
 summary: "Apartment leasing platform that streamlines renting with one-click applications, e-signed leases, and in-app payments — connecting renters directly with property managers."
 tech:
   - "React Native"

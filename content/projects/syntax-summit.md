@@ -10,7 +10,7 @@ tech:
   - "TypeScript"
   - "Tailwind CSS"
   - "Vercel"
-image: "/img/syntax-summit.png"
+image: "/img/syntax-summit.webp"
 features:
   - "Event Listings & Calendar"
   - "Presenter Profiles"
