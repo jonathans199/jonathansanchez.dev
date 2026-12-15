@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/community" },
 };
 
-type Item = { name: string; role: string; year?: number; text: string; live?: string; project?: string; img?: string };
+type Item = { name: string; role: string; year?: number; text: string; live?: string; project?: string; img?: string; img2?: string };
 
 const items: Item[] = [
   {
@@ -25,6 +25,8 @@ const items: Item[] = [
     role: "Founder",
     year: 2024,
     text: "Founded a local developer community focused on deep, hands-on learning sessions. Brings engineers together for technical deep-dives, code-alongs, and collaborative problem solving.",
+    img: "/img/devdive.webp",
+    img2: "/img/devdive-2.webp",
   },
   {
     name: "Tech Hub South Florida",
@@ -62,8 +64,16 @@ export default function CommunityPage() {
             </div>
             <div className={`lg:col-span-7 ${i % 2 ? "lg:order-1 lg:col-start-1 lg:row-start-1" : ""}`}>
               {it.img ? (
-                <div className="relative aspect-[16/10] overflow-hidden rounded-2xl border border-line bg-panel">
-                  <Image src={it.img} alt="" fill sizes="(min-width: 1024px) 58vw, 100vw" className="object-cover" />
+                <div className={it.img2 ? "grid gap-4 lg:relative lg:block lg:pb-[14%]" : undefined}>
+                  <div className="relative aspect-[16/10] overflow-hidden rounded-2xl border border-line bg-panel">
+                    <Image src={it.img} alt="" fill sizes="(min-width: 1024px) 58vw, 100vw" className="object-cover" />
+                  </div>
+                  {/* Second photo overlaps the first on desktop, stacks on phones */}
+                  {it.img2 && (
+                    <div className="relative aspect-[16/9] overflow-hidden rounded-2xl border border-line bg-panel lg:absolute lg:right-[-4%] lg:bottom-0 lg:w-[52%] lg:border-4 lg:border-ink lg:shadow-[0_20px_60px_#000a]">
+                      <Image src={it.img2} alt="" fill sizes="(min-width: 1024px) 30vw, 100vw" className="object-cover" />
+                    </div>
+                  )}
                 </div>
               ) : (
                 <p aria-hidden className="font-pixel text-[clamp(90px,16vw,260px)] leading-none font-bold text-panel select-none">{it.name}</p>
