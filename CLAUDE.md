@@ -1,108 +1,44 @@
-# CLAUDE.md
+@AGENTS.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+# jonathansanchez.dev
 
-## Overview
+Portfolio for Jonathan Sanchez: engineering leader, former CTO, drummer. Being rebuilt on the `redesign` branch; `main` still holds the old Pages Router site until launch.
 
-This is a personal portfolio website built with Next.js 13, TypeScript, and Tailwind CSS. The site showcases professional work, contributions, tutorials, and packages, deployed on Vercel.
+## Read first
 
-## Development Commands
+- `docs/redesign/04-build-plan.md`: phases, page list, content model, open questions
+- `docs/redesign/03-design-direction.md`: approved "drum machine" concept
+- `docs/redesign/prototype/`: the approved design in plain HTML. New pages must match it
+- `docs/` is planning material, not site code; keep it out of commits unless Jonathan says otherwise
 
-### Running the Development Server
+## Stack
+
+Next.js 16 (App Router, Turbopack), React 19, TypeScript, Tailwind CSS v4 (CSS-first config in `src/app/globals.css`, no `tailwind.config`). Vercel.
+
 ```bash
-npm run dev
-# or
-yarn dev
-```
-The dev server runs on port 3002 (configured in package.json).
-
-### Building for Production
-```bash
+npm run dev     # http://localhost:3002
 npm run build
-# or
-yarn build
-```
-
-### Running Production Server
-```bash
-npm start
-# or
-yarn start
-```
-
-### Linting
-```bash
 npm run lint
-# or
-yarn lint
 ```
 
-## Technology Stack
+## How it fits together
 
-- **Framework**: Next.js 13.1.6 (Pages Router)
-- **Language**: TypeScript 4.9.5
-- **Styling**: Tailwind CSS 3.2.4 with custom dark mode configuration
-- **UI Libraries**: React Icons, React Type Animation, React Markdown
-- **Node Version**: Requires Node.js >= 20.0.0
+| Path | What it is |
+|---|---|
+| `src/app/layout.tsx` | Fonts, metadata, colour-scheme head script, dock, footer, colour picker |
+| `src/app/globals.css` | Tokens. Colours are CSS variables (`--accent`, `--accent-2`, ...) exposed as `bg-accent`, `text-muted`, etc. |
+| `src/lib/site.ts` | Site name, URL, nav, social links, colour schemes |
+| `src/lib/drums.ts` | Shared Web Audio drum engine. Browser only; call `startAudio()` from a user gesture |
+| `src/components/` | `Dock`, `SiteFooter`, `ColorPicker`, `PageStub` |
+| `next.config.ts` | Permanent redirects for old URLs |
+| `data/*.js` | Old content, still to be moved into the new content model (phase 2) |
 
-## Architecture
+## Rules
 
-### Page Structure (Pages Router)
-
-The application uses Next.js Pages Router with the following structure:
-
-- `src/pages/_app.tsx` - Root application component that wraps all pages with Layout and applies Montserrat font
-- `src/pages/index.tsx` - Home page featuring hero section, about, work samples, skills, contributions, and contact
-- `src/pages/work/index.tsx` - Full portfolio/work showcase
-- `src/pages/contributions/index.tsx` - Open source contributions
-- `src/pages/packages/index.tsx` - NPM packages
-- `src/pages/tutorials/index.tsx` - Tutorial content
-- `src/pages/talks/index.tsx` - Presentations and talks
-- `src/pages/api/hello.ts` - API route example
-
-### Layout System
-
-The Layout component (src/layout/index.tsx) wraps all pages and includes:
-- **Navbar**: Fixed navigation with hamburger menu and social icons sidebar (desktop only)
-- **Footer**: Site footer
-- **Children**: Page content
-
-### Data Management
-
-Content is managed through static data files in the `/data` directory:
-- `data/projects.js` - Portfolio projects with metadata (title, description, tech stack, links)
-- `data/contributions.js` - Open source contributions
-- `data/packages.js` - NPM packages
-- `data/logos.js` - Logo design work
-
-Each data file exports arrays of objects using the `uid` library for unique IDs.
-
-### Styling Approach
-
-- **Global Styles**: `src/styles/globals.css` contains base styles and Tailwind directives
-- **Module CSS**: `src/styles/Home.module.css` for component-specific styles
-- **Dark Mode**: Configured in `tailwind.config.js` with `darkMode: 'class'`. The app wrapper in `_app.tsx` has a hardcoded `className="dark"` div, meaning the site is always in dark mode
-- **Custom Font**: Montserrat font loaded via `@next/font/google` and applied through CSS variables
-
-### Key Components
-
-- **WorkItem** (`src/components/WorkItem.tsx`) - Reusable component for displaying project cards
-- **Skills** (`src/components/Skills.tsx`) - Skills showcase section
-- **Navbar** (`src/layout/Navbar/Navbar.tsx`) - Navigation with mobile menu and social links
-
-## Configuration Notes
-
-- **Next.js Config**: `reactStrictMode: true`, `optimizeFonts: false`
-- **Tailwind**: JIT mode enabled, configured for src directory
-- **Port**: Development server runs on port 3002 (not default 3000)
-
-## Deployment
-
-The site is deployed on Vercel and available at jonathansanchez.dev.
-
-## Important Patterns
-
-1. **Content Updates**: When adding new projects, contributions, or packages, update the corresponding data file in `/data` directory
-2. **Image Assets**: Store images in `/public/img` with subdirectories for organization (icons, tech-icons, etc.)
-3. **Navigation**: The Navbar component includes both a mobile hamburger menu and a desktop social icons sidebar that slides in from the left
-4. **Routing**: Uses Next.js Link component for client-side navigation with anchor links for same-page sections (e.g., `/#about`, `/#skills`)
+- **Colour schemes:** three, picked by the visitor and saved in `localStorage`. Never hard-code an accent colour; use the tokens. Canvases redraw on the `schemechange` window event.
+- **Keep old URLs working:** `/projects/[slug]`, `/blog/[slug]` and `/privacy-policy` must not change. Add a redirect in `next.config.ts` for anything removed.
+- **SEO:** all text in server HTML, one `h1` per page, real text never baked into images.
+- **Accessibility:** WCAG 2.2 AA, every hover has a focus equivalent, respect `prefers-reduced-motion`.
+- **Facts about Jonathan** come only from `docs/redesign/01-positioning.md` or from him. Never invent results.
+- Code comments: one line. Never leave a `catch` empty.
+- No AI attribution in commits, PRs or comments. Do not commit, push or deploy without Jonathan's OK.
