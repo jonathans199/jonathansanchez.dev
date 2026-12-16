@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { experience, timeline } from "../../../content/experience";
 
@@ -41,13 +42,16 @@ export default function ExperiencePage() {
                 <span className="sr-only"> to </span>
                 {j.end === "present" ? "Now" : j.end}
               </p>
-              <div>
+              <div className="flex items-start gap-6">
+                <div className="min-w-0 flex-1">
                 <h2 className="font-display text-[clamp(30px,3.4vw,54px)] leading-[0.98] font-extrabold tracking-[-0.03em]">{j.company}</h2>
                 <p className="mt-2 text-lg">
                   {j.role}
                   {j.cto && j.role !== "CTO" && <span className="ml-3 inline-block rounded-full bg-accent-2 px-2.5 py-0.5 align-middle text-xs font-semibold tracking-wider text-ink uppercase">{j.role.includes("CTO") ? "CTO" : "Owner"}</span>}
                 </p>
                 <p className="mt-2 max-w-[36em] text-muted">{j.result}</p>
+                </div>
+                {j.image && <Image src={j.image} alt={`${j.company}`} width={120} height={120} className="size-24 shrink-0 rounded-xl border border-line object-cover md:size-[120px]" />}
               </div>
               <div aria-hidden className="grid grid-cols-[repeat(22,1fr)] gap-[3px] md:col-start-2 lg:col-start-auto">
                 {years.map((y) => (
