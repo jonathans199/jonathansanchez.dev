@@ -4,8 +4,8 @@ export type CtoRole = { company: string; role: string; about?: string; href?: st
 export const ctoRoles: CtoRole[] = [
   { company: "Asoftio", role: "CTO and co-owner", about: "Built marketing systems for more than 20,000 users." },
   { company: "Bundle IQ", role: "Interim CTO", about: "An AI knowledge platform that turns files, docs, email and video into answers you can trust." },
-  { company: "FavePage", role: "CTO", about: "A social recommendation app for sharing favorite things with people you know and trust." },
-  { company: "Forcoda", role: "CTO" },
+  { company: "FavePage", role: "Fractional CTO", about: "A social recommendation app for sharing favorite things with people you know and trust." },
+  { company: "Forcoda", role: "Fractional CTO" },
   { company: "HempTemps & Vulcan Squad", role: "CTO", about: "Workforce platform. Set the platform strategy, built the product, and hired and mentored the team behind it.", href: "/projects/hemptemps-employment-platform" },
   { company: "ICP Miami & Mexico", role: "CTO and co-owner", about: "Heavy equipment parts distributor. Grew annual sales from under $500K to $3M." },
 ];
