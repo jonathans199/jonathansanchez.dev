@@ -3,7 +3,7 @@ import { Funnel_Display, Funnel_Sans, Handjet } from "next/font/google";
 import { ColorPicker } from "@/components/ColorPicker";
 import { Dock } from "@/components/Dock";
 import { SiteFooter } from "@/components/SiteFooter";
-import { DEFAULT_SCHEME, schemeScript, site } from "@/lib/site";
+import { DEFAULT_SCHEME, schemeScript, site, defaultShareImage } from "@/lib/site";
 import "./globals.css";
 
 const display = Funnel_Display({ subsets: ["latin"], variable: "--font-funnel-display", display: "swap" });
@@ -14,8 +14,8 @@ export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: { default: site.title, template: `%s | ${site.name}` },
   description: site.description,
-  openGraph: { type: "website", siteName: site.name, title: site.title, description: site.description, url: site.url },
-  twitter: { card: "summary_large_image", title: site.title, description: site.description },
+  openGraph: { type: "website", siteName: site.name, title: site.title, description: site.description, url: site.url, images: [defaultShareImage] },
+  twitter: { card: "summary_large_image", title: site.title, description: site.description, images: [defaultShareImage] },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

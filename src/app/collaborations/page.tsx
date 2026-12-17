@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/site";
 import Link from "next/link";
 import { ArchiveRow } from "@/components/projects/ArchiveRow";
 import { getProjects } from "@/lib/projects";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "Collaborations",
   description: "Apps and platforms Jonathan Sanchez built together with other teams, agencies and founders.",
-  alternates: { canonical: "/collaborations" },
-};
+  path: "/collaborations",
+});
 
 export default function CollaborationsPage() {
   const list = getProjects().filter((p) => p.collaboration);
@@ -21,6 +22,7 @@ export default function CollaborationsPage() {
           <span className="text-paper">{list.length} projects built with other teams.</span> Shared repos, shared launches. <Link href="/projects" className="text-paper underline underline-offset-4 hover:text-accent">See all work</Link>.
         </p>
       </header>
+      <h2 className="sr-only">Projects</h2>
       <ul className="mt-14 border-t border-line">
         {list.map((p) => (
           <ArchiveRow key={p.slug} p={p} />

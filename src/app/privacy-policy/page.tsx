@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/site";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "Privacy policy",
-  description: "Privacy Policy for Jonathan Sanchez mobile applications",
-  alternates: { canonical: "/privacy-policy" },
-};
+  description: "Privacy policy for Jonathan Sanchez's mobile apps: what data is collected, how it is used and how in-app purchases are handled.",
+  path: "/privacy-policy",
+});
 
 // App store listings link here; keep the wording unless Jonathan changes it
 const iap = [

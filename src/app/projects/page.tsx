@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/site";
 import Link from "next/link";
 import { ArchiveRow, typeKey } from "@/components/projects/ArchiveRow";
 import { Cover } from "@/components/projects/Cover";
@@ -7,11 +8,11 @@ import { TechPill } from "@/components/projects/TechPill";
 import { TypeFilter } from "@/components/projects/TypeFilter";
 import { PROJECT_TYPES, getProjects, yearRange } from "@/lib/projects";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "Work",
   description: "Mobile apps, web platforms, e-commerce and open source built or led by Jonathan Sanchez, with the technology behind each one.",
-  alternates: { canonical: "/projects" },
-};
+  path: "/projects",
+});
 
 export default function ProjectsPage() {
   const projects = getProjects();

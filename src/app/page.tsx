@@ -1,10 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
+import type { Metadata } from "next";
 import { experience, timeline } from "../../content/experience";
-
-const WORDS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen"];
-const trackWord = (n: number) => WORDS[n] ?? String(n);
 import { CaseArt, type ArtName } from "@/components/home/CaseArt";
 import { Career } from "@/components/home/Career";
 import { HeroPads } from "@/components/home/HeroPads";
@@ -12,6 +10,34 @@ import { Proof, type Stat } from "@/components/home/Proof";
 import { Belt } from "@/components/home/Belt";
 import { Wordmark } from "@/components/home/Wordmark";
 import { ContactForm } from "@/components/contact/ContactForm";
+import { JsonLd } from "@/components/JsonLd";
+import { personId, site } from "@/lib/site";
+
+const WORDS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen"];
+const trackWord = (n: number) => WORDS[n] ?? String(n);
+
+export const metadata: Metadata = { alternates: { canonical: "/" } };
+
+// Who Jonathan is, for search engines and AI answers; employer left out on purpose
+const profile = {
+  "@context": "https://schema.org",
+  "@graph": [
+    { "@type": "WebSite", "@id": `${site.url}/#website`, url: site.url, name: site.name, publisher: { "@id": personId } },
+    { "@type": "ProfilePage", "@id": `${site.url}/#profile`, url: site.url, mainEntity: { "@id": personId } },
+    {
+      "@type": "Person",
+      "@id": personId,
+      name: site.name,
+      url: site.url,
+      image: `${site.url}/img/portrait-cut.webp`,
+      jobTitle: "Engineering leader and fractional CTO",
+      description: site.description,
+      knowsAbout: ["Engineering leadership", "Fractional CTO", "AI product development", "Retrieval-augmented generation", "LangChain", "React Native", "Next.js", "Node.js", "TypeScript", "AWS", "Product information management", "E-commerce"],
+      knowsLanguage: ["English", "Spanish"],
+      sameAs: site.social.map((s) => s.href),
+    },
+  ],
+};
 import "./home.css";
 
 const stats: Stat[] = [
@@ -31,6 +57,7 @@ const life = ["Rosita, the motorcycle", "Cielo, the Maltese", "Boating", "Woodwo
 export default function Home() {
   return (
     <main id="main" className="home">
+      <JsonLd data={profile} />
       <section className="hero">
         <HeroPads />
         <h1>

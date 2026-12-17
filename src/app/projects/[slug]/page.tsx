@@ -5,7 +5,8 @@ import { Cover } from "@/components/projects/Cover";
 import { ProjectLinks } from "@/components/projects/ProjectLinks";
 import { TechPill } from "@/components/projects/TechPill";
 import { getProject, getProjects } from "@/lib/projects";
-import { site } from "@/lib/site";
+import { JsonLd } from "@/components/JsonLd";
+import { breadcrumbs, pageMeta, personId, site } from "@/lib/site";
 
 export const dynamicParams = false;
 
@@ -17,12 +18,7 @@ export async function generateMetadata({ params }: PageProps<"/projects/[slug]">
   const p = getProject((await params).slug);
   if (!p) return {};
   const title = p.tagline ? `${p.title}: ${p.tagline}` : p.title;
-  return {
-    title,
-    description: p.summary,
-    alternates: { canonical: `/projects/${p.slug}` },
-    openGraph: { title, description: p.summary, images: p.image ? [p.image] : undefined },
-  };
+  return pageMeta({ title, description: p.summary, path: `/projects/${p.slug}`, image: p.image });
 }
 
 const SOFTWARE = new Set(["Mobile app", "Web app", "Open source", "E-commerce"]);
@@ -46,12 +42,13 @@ export default async function ProjectPage({ params }: PageProps<"/projects/[slug
     ...(SOFTWARE.has(p.type) && { applicationCategory: p.type === "Mobile app" ? "MobileApplication" : "WebApplication" }),
     ...(os && { operatingSystem: os }),
     ...(p.links?.live && { sameAs: p.links.live }),
-    author: { "@type": "Person", name: site.name, url: site.url },
+    author: { "@type": "Person", "@id": personId, name: site.name, url: site.url },
   };
 
   return (
     <main id="main" className="px-pad pt-[13vh] pb-24">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
+      <JsonLd data={jsonLd} />
+      <JsonLd data={breadcrumbs([{ name: "Work", path: "/projects" }, { name: p.title }])} />
       <nav aria-label="Breadcrumb" className="text-muted">
         <Link href="/projects" className="hover:text-accent">Work</Link> <span aria-hidden>/</span> {p.type}
       </nav>
@@ -69,7 +66,7 @@ export default async function ProjectPage({ params }: PageProps<"/projects/[slug
 
       <figure className="relative mt-12 aspect-[16/9] overflow-hidden rounded-2xl border border-line bg-panel">
         <div className="absolute inset-4 md:inset-8">
-          <Cover src={p.image} title={p.title} sizes="100vw" fit="contain" priority />
+          <Cover src={p.image} title={p.title} alt={`${p.title} screenshot`} sizes="100vw" fit="contain" priority />
         </div>
       </figure>
 

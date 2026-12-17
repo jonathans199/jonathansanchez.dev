@@ -1,0 +1,24 @@
+# Jonathan Sanchez
+
+> Engineering leader who builds teams and ships products. Former CTO and business co-owner, from workforce software to heavy equipment. Works as a fractional CTO and AI CTO for startups and growing businesses.
+
+## Key pages
+
+- [Fractional CTO and AI CTO](https://www.jonathansanchez.dev/fractional-cto): companies he has led technology for, results, and how to start a conversation
+- [Experience](https://www.jonathansanchez.dev/experience): roles from 2005 to today, with a result for each
+- [Work](https://www.jonathansanchez.dev/projects): mobile apps, web platforms, e-commerce and open source he built or led
+- [Tech](https://www.jonathansanchez.dev/tech): the technologies he builds with and the projects behind each
+- [Blog](https://www.jonathansanchez.dev/blog): engineering guides and build notes
+- [Community](https://www.jonathansanchez.dev/community): founder of Syntax Summit and devDive, speaker and hackathon judge at Tech Hub South Florida
+
+## Results
+
+- Grew annual sales at ICP Miami from under $500K to $3M as CTO and co-owner
+- Mentored more than 150 engineers across 12 cohorts at Boca Code
+- Cut engineering time and operating costs for mobile releases by more than 45% at CYPHER Learning
+- Halved product enrichment time and doubled the catalog at City Furniture
+- Built a retrieval-based AI assistant for a law firm with LangChain
+
+## Contact
+
+Use the contact form at https://www.jonathansanchez.dev/#contact or LinkedIn: https://www.linkedin.com/in/jonathansanchez199/

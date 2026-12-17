@@ -1,14 +1,15 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/site";
 import Image from "next/image";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "Community",
   description: "Jonathan Sanchez founded Syntax Summit and devDive, South Florida developer meetups, and speaks at local tech events.",
-  alternates: { canonical: "/community" },
-};
+  path: "/community",
+});
 
-type Item = { name: string; role: string; year?: number; text: string; live?: string; project?: string; img?: string; img2?: string };
+type Item = { name: string; role: string; year?: number; text: string; live?: string; project?: string; img?: string; img2?: string; alt?: string };
 
 const items: Item[] = [
   {
@@ -19,6 +20,7 @@ const items: Item[] = [
     live: "https://www.syntaxsummit.com/",
     project: "/projects/syntax-summit",
     img: "/img/syntax-summit.webp",
+    alt: "The Syntax Summit website",
   },
   {
     name: "devDive",
@@ -27,12 +29,14 @@ const items: Item[] = [
     text: "Founded a local developer community focused on deep, hands-on learning sessions. Brings engineers together for technical deep-dives, code-alongs, and collaborative problem solving.",
     img: "/img/devdive.webp",
     img2: "/img/devdive-2.webp",
+    alt: "devDive members together at a meetup",
   },
   {
     name: "Tech Hub South Florida",
     role: "Speaker and hackathon judge",
     text: "Judged a Tech Hub South Florida hackathon and spoke on building modern web applications and engineering practices. Engaged with the regional tech community of founders, engineers, and innovators driving South Florida's tech ecosystem.",
     img: "/img/tech-hub-south-florida.webp",
+    alt: "Tech Hub South Florida PULSE 2026 event",
   },
 ];
 
@@ -66,12 +70,12 @@ export default function CommunityPage() {
               {it.img ? (
                 <div className={it.img2 ? "grid gap-4 lg:relative lg:block lg:pb-[14%]" : undefined}>
                   <div className="relative aspect-[16/10] overflow-hidden rounded-2xl border border-line bg-panel">
-                    <Image src={it.img} alt="" fill sizes="(min-width: 1024px) 58vw, 100vw" className="object-cover" />
+                    <Image src={it.img} alt={it.alt ?? ""} fill sizes="(min-width: 1024px) 58vw, 100vw" className="object-cover" />
                   </div>
                   {/* Second photo overlaps the first on desktop, stacks on phones */}
                   {it.img2 && (
                     <div className="relative aspect-[16/9] overflow-hidden rounded-2xl border border-line bg-panel lg:absolute lg:right-[-4%] lg:bottom-0 lg:w-[52%] lg:border-4 lg:border-ink lg:shadow-[0_20px_60px_#000a]">
-                      <Image src={it.img2} alt="" fill sizes="(min-width: 1024px) 30vw, 100vw" className="object-cover" />
+                      <Image src={it.img2} alt={it.alt ?? ""} fill sizes="(min-width: 1024px) 30vw, 100vw" className="object-cover" />
                     </div>
                   )}
                 </div>

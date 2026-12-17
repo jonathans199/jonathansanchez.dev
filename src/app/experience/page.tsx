@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/site";
 import Link from "next/link";
 import { experience, timeline } from "../../../content/experience";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "Experience",
   description: "Jonathan Sanchez's career from Carnival Cruise Lines to CTO and co-owner roles, City Furniture, Boca Code and CYPHER Learning, with a result for every role.",
-  alternates: { canonical: "/experience" },
-};
+  path: "/experience",
+});
 
 const years = Array.from({ length: timeline.to - timeline.from + 1 }, (_, i) => timeline.from + i);
 

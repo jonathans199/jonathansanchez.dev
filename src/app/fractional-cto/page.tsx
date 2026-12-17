@@ -1,16 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { aiWork, ctoRoles, engagements, proof, services } from "../../../content/fractional";
-import { site } from "@/lib/site";
+import { JsonLd } from "@/components/JsonLd";
+import { pageMeta, personId, site } from "@/lib/site";
 
 const description = "Fractional and AI CTO for startups and growing businesses. Former CTO and co-owner at ICP Miami, Asoftio, HempTemps and more, and interim CTO at an AI platform.";
 
-export const metadata: Metadata = {
-  title: "Fractional CTO and AI CTO",
-  description,
-  alternates: { canonical: "/fractional-cto" },
-  openGraph: { title: "Fractional CTO and AI CTO | Jonathan Sanchez", description, url: `${site.url}/fractional-cto` },
-};
+export const metadata: Metadata = pageMeta({ title: "Fractional CTO and AI CTO", description, path: "/fractional-cto", image: "/og-fractional-cto.jpg" });
 
 const kicker = "font-pixel text-2xl tracking-[0.15em] text-accent uppercase";
 const h2 = "font-display text-[clamp(40px,5.5vw,92px)] leading-[0.95] font-extrabold tracking-[-0.04em]";
@@ -23,12 +19,12 @@ export default function FractionalCtoPage() {
     name: "Fractional CTO and AI CTO",
     description,
     url: `${site.url}/fractional-cto`,
-    provider: { "@type": "Person", name: site.name, url: site.url, jobTitle: "Fractional CTO" },
+    provider: { "@id": personId },
   };
 
   return (
     <main id="main" className="px-pad pt-[14vh] pb-24">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
+      <JsonLd data={jsonLd} />
 
       <header>
         <p className={kicker}>Fractional CTO · AI CTO</p>

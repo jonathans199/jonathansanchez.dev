@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/site";
 import Link from "next/link";
 import { DrumMachine } from "@/components/drum-machine/DrumMachine";
 import "@/components/drum-machine/drum-machine.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "Drum machine",
   description: "Make a beat on a free 80s drum machine in your browser. Nine synthesised drums, swing, gated reverb and shareable patterns.",
-};
+  path: "/drum-machine",
+});
 
 export default function Page() {
   return (

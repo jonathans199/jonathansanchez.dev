@@ -3,7 +3,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { TechPill } from "@/components/projects/TechPill";
 import { formatDate, getPost, getPosts } from "@/lib/blog";
-import { site } from "@/lib/site";
+import { JsonLd } from "@/components/JsonLd";
+import { breadcrumbs, pageMeta, personId, site } from "@/lib/site";
 
 export const dynamicParams = false;
 
@@ -15,24 +16,9 @@ export async function generateMetadata({ params }: PageProps<"/blog/[slug]">): P
   const { slug } = await params;
   const p = getPosts().find((x) => x.slug === slug);
   if (!p) return {};
-  const images = p.image ? [p.image] : undefined;
-  return {
-    title: p.title,
-    description: p.description,
-    alternates: { canonical: `/blog/${p.slug}` },
-    openGraph: {
-      type: "article",
-      siteName: site.name,
-      url: `/blog/${p.slug}`,
-      title: p.title,
-      description: p.description,
-      publishedTime: p.date,
-      authors: [site.url],
-      tags: p.tags,
-      images,
-    },
-    twitter: { card: images ? "summary_large_image" : "summary", title: p.title, description: p.description, images },
-  };
+  // Long titles skip the name suffix so they fit in search results
+  const meta = pageMeta({ title: p.title, description: p.description, path: `/blog/${p.slug}`, image: p.image, absolute: p.title.length > 42, type: "article" });
+  return { ...meta, openGraph: { ...meta.openGraph, type: "article", publishedTime: p.date, authors: [site.url], tags: p.tags } };
 }
 
 // Long-form Markdown styles; code blocks and tables scroll inside themselves so the page never does
@@ -74,12 +60,13 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
     datePublished: p.date,
     keywords: p.tags.join(", "),
     ...(p.image && { image: `${site.url}${p.image}` }),
-    author: { "@type": "Person", name: site.name, url: site.url },
+    author: { "@type": "Person", "@id": personId, name: site.name, url: site.url },
   };
 
   return (
     <main id="main" className="px-pad pt-[13vh] pb-24">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
+      <JsonLd data={jsonLd} />
+      <JsonLd data={breadcrumbs([{ name: "Blog", path: "/blog" }, { name: p.title }])} />
       <nav aria-label="Breadcrumb" className="text-muted">
         <Link href="/blog" className="hover:text-accent">Blog</Link> <span aria-hidden>/</span> {p.tags[0]}
       </nav>

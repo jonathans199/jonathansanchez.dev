@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+
 export const site = {
   name: "Jonathan Sanchez",
   url: "https://www.jonathansanchez.dev",
@@ -10,6 +12,35 @@ export const site = {
     { label: "Medium", href: "https://medium.com/@jonathans199" },
   ],
 };
+
+export const personId = `${site.url}/#person`;
+
+// Link-preview image for pages without their own; a page's openGraph replaces the layout's, so every page sets one
+export const defaultShareImage = { url: "/og.jpg", width: 1200, height: 630, alt: "Jonathan Sanchez, engineering leader and fractional and AI CTO: builds teams, ships products." };
+
+type MetaInput = { title: string; description: string; path: string; image?: string; absolute?: boolean; type?: "website" | "article" };
+
+// Title, canonical, Open Graph and Twitter in one place so pages never inherit the home page's values
+export function pageMeta({ title, description, path, image, absolute, type = "website" }: MetaInput): Metadata {
+  const shareTitle = absolute ? title : `${title} | ${site.name}`;
+  const img = { images: [image ? { url: image } : defaultShareImage] };
+  return {
+    title: absolute ? { absolute: title } : title,
+    description,
+    alternates: { canonical: path },
+    openGraph: { type, siteName: site.name, url: path, title: shareTitle, description, ...img },
+    twitter: { card: "summary_large_image", title: shareTitle, description, ...img },
+  };
+}
+
+// BreadcrumbList for a page; the last item is the current page and needs no path
+export function breadcrumbs(items: { name: string; path?: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((it, i) => ({ "@type": "ListItem", position: i + 1, name: it.name, ...(it.path ? { item: `${site.url}${it.path}` } : {}) })),
+  };
+}
 
 export const nav = [
   { href: "/projects", label: "Work" },

@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/site";
 import Link from "next/link";
 import { TECH_KINDS } from "../../../content/tech";
 import { getProjects, getTechUsage } from "@/lib/projects";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "Tech",
   description: "The technologies Jonathan Sanchez builds with, from React Native and Next.js to Node.js, MongoDB and AWS, with every project that uses each one.",
-  alternates: { canonical: "/tech" },
-};
+  path: "/tech",
+});
 
 // Bigger type for technologies used in more projects
 const size = (n: number) => (n >= 8 ? "text-[clamp(44px,6.5vw,104px)]" : n >= 4 ? "text-[clamp(36px,4.6vw,72px)]" : n >= 2 ? "text-[clamp(28px,3.2vw,48px)]" : "text-[clamp(22px,2.2vw,32px)]");

@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/site";
 import Link from "next/link";
 import { TechPill } from "@/components/projects/TechPill";
 import { formatDate, getPosts } from "@/lib/blog";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "Blog",
   description: "Step-by-step guides by Jonathan Sanchez on deploying Node APIs to AWS, Heroku and Vercel, SSL, authentication, React and Swift.",
-  alternates: { canonical: "/blog" },
-};
+  path: "/blog",
+});
 
 export default function BlogPage() {
   const posts = getPosts();

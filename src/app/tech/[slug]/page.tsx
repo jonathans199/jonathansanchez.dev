@@ -4,6 +4,8 @@ import { notFound } from "next/navigation";
 import { ArchiveRow } from "@/components/projects/ArchiveRow";
 import { TechIcon } from "@/components/projects/TechIcon";
 import { findTech, getTechUsage, yearRange } from "@/lib/projects";
+import { JsonLd } from "@/components/JsonLd";
+import { breadcrumbs, pageMeta } from "@/lib/site";
 
 export const dynamicParams = false;
 
@@ -17,11 +19,7 @@ export async function generateMetadata({ params }: PageProps<"/tech/[slug]">): P
   const t = find((await params).slug);
   if (!t) return {};
   const n = t.projects.length;
-  return {
-    title: `${t.name} projects`,
-    description: `${n} ${n === 1 ? "project" : "projects"} Jonathan Sanchez built with ${t.name}: ${t.projects.slice(0, 4).map((p) => p.title).join(", ")}.`,
-    alternates: { canonical: `/tech/${t.slug}` },
-  };
+  return pageMeta({ title: `${t.name} projects`, description: `${n} ${n === 1 ? "project" : "projects"} Jonathan Sanchez built with ${t.name}: ${t.projects.slice(0, 4).map((p) => p.title).join(", ")}.`, path: `/tech/${t.slug}` });
 }
 
 export default async function TechDetailPage({ params }: PageProps<"/tech/[slug]">) {
@@ -36,6 +34,7 @@ export default async function TechDetailPage({ params }: PageProps<"/tech/[slug]
 
   return (
     <main id="main" className="px-pad pt-[13vh] pb-24">
+      <JsonLd data={breadcrumbs([{ name: "Tech", path: "/tech" }, { name: t.name }])} />
       <nav aria-label="Breadcrumb" className="text-muted">
         <Link href="/tech" className="hover:text-accent">Tech</Link> <span aria-hidden>/</span> {t.kind}
       </nav>
@@ -52,6 +51,7 @@ export default async function TechDetailPage({ params }: PageProps<"/tech/[slug]
         </p>
       </header>
 
+      <h2 className="sr-only">Projects</h2>
       <ul className="mt-14 border-t border-line">
         {t.projects.map((p) => (
           <ArchiveRow key={p.slug} p={p} />
