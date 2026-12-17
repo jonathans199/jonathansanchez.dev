@@ -84,19 +84,16 @@ export default function ExperiencePage() {
 
       <section aria-labelledby="certs" className="mt-20 grid gap-6 md:grid-cols-[9rem_minmax(0,1fr)] md:gap-x-10">
         <h2 id="certs" className="font-pixel text-2xl leading-tight tracking-[0.15em] text-accent uppercase">Certifications</h2>
-        <ul className="grid border-t border-line sm:grid-cols-2 lg:grid-cols-3">
-          {sortedCertifications.map((c) => (
-            <li key={c.name} className="border-b border-line py-5 sm:pr-8">
-              <p className="text-sm text-muted">{c.issuer}{c.year ? <span className="font-pixel text-base tracking-[0.1em] text-accent-2"> · {c.year}</span> : null}</p>
-              <h3 className="mt-1 font-display text-xl leading-tight font-extrabold tracking-[-0.01em]">{c.name}</h3>
-              {c.url && (
-                <a href={c.url} target="_blank" rel="noopener" className="mt-2 inline-block text-sm underline underline-offset-4 hover:text-accent focus-visible:text-accent">
-                  Verify <span aria-hidden>↗</span><span className="sr-only"> {c.name} (opens in a new tab)</span>
-                </a>
-              )}
-            </li>
-          ))}
-        </ul>
+        <div>
+          <ul className="flex flex-wrap gap-2">
+            {sortedCertifications.map((c) => (
+              <li key={c.name} className="rounded-full border border-line px-4 py-2 text-sm">{c.name}</li>
+            ))}
+          </ul>
+          <p className="mt-5 text-lg text-muted">
+            <Link href="/certifications" className="text-paper underline underline-offset-4 hover:text-accent">What each one covers</Link>.
+          </p>
+        </div>
       </section>
 
       <p className="mt-20 text-lg text-muted">

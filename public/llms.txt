@@ -6,6 +6,7 @@
 
 - [CTO experience](https://www.jonathansanchez.dev/cto-experience): companies he has led technology for, results and AI work
 - [Experience](https://www.jonathansanchez.dev/experience): roles from 2005 to today, with a result for each
+- [Certifications](https://www.jonathansanchez.dev/certifications): AWS Certified Developer – Associate and Cloud Practitioner, MCSA, MCP, CompTIA A+ and Network+, ITIL and more
 - [Work](https://www.jonathansanchez.dev/projects): mobile apps, web platforms, AI agents, e-commerce and open source he built or led
 - [Tech](https://www.jonathansanchez.dev/tech): the technologies he builds with and the projects behind each
 - [Blog](https://www.jonathansanchez.dev/blog): engineering guides and build notes
