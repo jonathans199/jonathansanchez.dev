@@ -5,7 +5,6 @@ import { useRef } from "react";
 
 // Pages the dock hides on small screens, opened from a native popover
 const links = [
-  { href: "/fractional-cto", label: "Fractional CTO" },
   { href: "/tech", label: "Tech" },
   { href: "/blog", label: "Blog" },
   { href: "/collaborations", label: "Collaborations" },

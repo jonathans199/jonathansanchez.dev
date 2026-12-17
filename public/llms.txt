@@ -1,23 +1,23 @@
 # Jonathan Sanchez
 
-> Engineering leader who builds teams and ships products. Former CTO and business co-owner, from workforce software to heavy equipment. Works as a fractional CTO and AI CTO for startups and growing businesses.
+> Engineering leader who leads teams and ships with AI agents. Former CTO and business co-owner, from workforce software to heavy equipment. Leads a team of 10 across the US, Romania and India at CYPHER Learning.
 
 ## Key pages
 
-- [Fractional CTO and AI CTO](https://www.jonathansanchez.dev/fractional-cto): companies he has led technology for, results, and how to start a conversation
+- [CTO experience](https://www.jonathansanchez.dev/cto-experience): companies he has led technology for, results and AI work
 - [Experience](https://www.jonathansanchez.dev/experience): roles from 2005 to today, with a result for each
-- [Work](https://www.jonathansanchez.dev/projects): mobile apps, web platforms, e-commerce and open source he built or led
+- [Work](https://www.jonathansanchez.dev/projects): mobile apps, web platforms, AI agents, e-commerce and open source he built or led
 - [Tech](https://www.jonathansanchez.dev/tech): the technologies he builds with and the projects behind each
 - [Blog](https://www.jonathansanchez.dev/blog): engineering guides and build notes
-- [Community](https://www.jonathansanchez.dev/community): founder of Syntax Summit and devDive, speaker and hackathon judge at Tech Hub South Florida
+- [Community](https://www.jonathansanchez.dev/community): founder of Syntax Summit and devDive, speaker and hackathon judge at Tech Hub South Florida, director at Boca Raton Urban Gardens
 
 ## Results
 
+- Ten AI agents for McCready Law: a case assistant, call summaries and eight drafting agents, each checked by an attorney
 - Grew annual sales at ICP Miami from under $500K to $3M as CTO and co-owner
 - Mentored more than 150 engineers across 12 cohorts at Boca Code
-- Cut engineering time and operating costs for mobile releases by more than 45% at CYPHER Learning
+- Cut engineering time and cost per mobile release by more than 45% at CYPHER Learning
 - Halved product enrichment time and doubled the catalog at City Furniture
-- Built a retrieval-based AI assistant for a law firm with LangChain
 
 ## Contact
 

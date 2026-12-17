@@ -68,15 +68,15 @@ export default function ExperiencePage() {
         })}
       </ol>
 
-      {/* Fractional roles are named only on /fractional-cto, never with dates */}
-      <section aria-labelledby="fractional" className="mt-20 grid gap-6 md:grid-cols-[9rem_minmax(0,1fr)] md:gap-x-10">
-        <h2 id="fractional" className="font-pixel text-2xl leading-tight tracking-[0.15em] text-accent uppercase">Fractional CTO</h2>
+      {/* Concurrent CTO roles are named only on /cto-experience, never with dates */}
+      <section aria-labelledby="cto-roles" className="mt-20 grid gap-6 md:grid-cols-[9rem_minmax(0,1fr)] md:gap-x-10">
+        <h2 id="cto-roles" className="font-pixel text-2xl leading-tight tracking-[0.15em] text-accent uppercase">CTO roles</h2>
         <div>
           <p className="max-w-[22em] font-display text-[clamp(28px,3vw,44px)] leading-[1.05] font-extrabold tracking-[-0.03em]">
             Hands-on technology leadership for startups and growing businesses.
           </p>
           <p className="mt-4 max-w-[36em] text-lg text-muted">
-            <Link href="/fractional-cto" className="text-paper underline underline-offset-4 hover:text-accent">See the companies and how I work</Link>.
+            <Link href="/cto-experience" className="text-paper underline underline-offset-4 hover:text-accent">See the companies and results</Link>.
           </p>
         </div>
       </section>

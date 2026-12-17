@@ -1,4 +1,4 @@
-// Content for /fractional-cto. Roles are listed without dates and alphabetically, on purpose
+// Content for /cto-experience. Roles are listed without dates and alphabetically, on purpose
 export type CtoRole = { company: string; role: string; about?: string; href?: string };
 
 export const ctoRoles: CtoRole[] = [

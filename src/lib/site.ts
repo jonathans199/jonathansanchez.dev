@@ -3,9 +3,9 @@ import type { Metadata } from "next";
 export const site = {
   name: "Jonathan Sanchez",
   url: "https://www.jonathansanchez.dev",
-  title: "Jonathan Sanchez | Engineering Leader, Fractional & AI CTO",
+  title: "Jonathan Sanchez | Engineering Leader, Former CTO, AI Agents",
   description:
-    "Engineering leader and fractional AI CTO. Former CTO and co-owner who builds teams that ship faster with AI agents, with the review and guardrails that keep it safe.",
+    "Engineering leader and former CTO and co-owner who builds teams that ship faster with AI agents, with the review and guardrails that keep it safe.",
   social: [
     { label: "GitHub", href: "https://github.com/jonathans199" },
     { label: "LinkedIn", href: "https://www.linkedin.com/in/jonathansanchez199/" },
@@ -16,7 +16,7 @@ export const site = {
 export const personId = `${site.url}/#person`;
 
 // Link-preview image for pages without their own; a page's openGraph replaces the layout's, so every page sets one
-export const defaultShareImage = { url: "/og.jpg", width: 1200, height: 630, alt: "Jonathan Sanchez, engineering leader and fractional and AI CTO: leads teams and ships with AI agents." };
+export const defaultShareImage = { url: "/og.jpg", width: 1200, height: 630, alt: "Jonathan Sanchez, engineering leader and former CTO: leads teams and ships with AI agents." };
 
 type MetaInput = { title: string; description: string; path: string; image?: string; absolute?: boolean; type?: "website" | "article" };
 
@@ -45,7 +45,6 @@ export function breadcrumbs(items: { name: string; path?: string }[]) {
 export const nav = [
   { href: "/projects", label: "Work" },
   { href: "/experience", label: "Experience" },
-  { href: "/fractional-cto", label: "Fractional CTO", wideOnly: true },
   { href: "/tech", label: "Tech", desktopOnly: true },
   { href: "/blog", label: "Blog", desktopOnly: true },
 ];
@@ -54,6 +53,7 @@ export const footerNav = [
   ...nav.map(({ href, label }) => ({ href, label })),
   { href: "/collaborations", label: "Collaborations" },
   { href: "/community", label: "Community" },
+  { href: "/cto-experience", label: "CTO experience" },
   { href: "/projects/react-native-image-gallery-swiper", label: "Packages" },
   { href: "/drum-machine", label: "Drum machine" },
   { href: "/privacy-policy", label: "Privacy policy" },

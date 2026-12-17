@@ -3,6 +3,7 @@ import type { NextConfig } from "next";
 // Old URLs that keep their search value; see docs/redesign/research/01-current-site.md, section 8
 const moved: [string, string][] = [
   ["/work", "/projects"],
+  ["/fractional-cto", "/cto-experience"],
   ["/talks", "/community"],
   ["/tv", "/"],
   ["/contributions", "/collaborations"],

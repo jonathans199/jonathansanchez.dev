@@ -2,25 +2,17 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { aiWork, ctoRoles, engagements, proof, services } from "../../../content/fractional";
 import { JsonLd } from "@/components/JsonLd";
-import { pageMeta, personId, site } from "@/lib/site";
+import { breadcrumbs, pageMeta } from "@/lib/site";
 
-const description = "Fractional CTO and AI CTO for startups adopting agentic engineering. Former CTO and co-owner at ICP Miami, Asoftio and HempTemps; interim CTO at an AI platform.";
+const description = "CTO, interim CTO and co-owner roles at ICP Miami, Asoftio, HempTemps, Bundle IQ and more, with the results and the AI work behind them.";
 
-export const metadata: Metadata = pageMeta({ title: "Fractional CTO and AI CTO for Startups", description, path: "/fractional-cto", image: "/og-fractional-cto.jpg" });
+export const metadata: Metadata = pageMeta({ title: "CTO Experience", description, path: "/cto-experience", image: "/og-cto-experience.jpg" });
 
 const kicker = "font-pixel text-2xl tracking-[0.15em] text-accent uppercase";
 const h2 = "font-display text-[clamp(40px,5.5vw,92px)] leading-[0.95] font-extrabold tracking-[-0.04em]";
 
-export default function FractionalCtoPage() {
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    serviceType: ["Fractional CTO", "AI CTO"],
-    name: "Fractional CTO and AI CTO",
-    description,
-    url: `${site.url}/fractional-cto`,
-    provider: { "@id": personId },
-  };
+export default function CtoExperiencePage() {
+  const jsonLd = breadcrumbs([{ name: "Home", path: "/" }, { name: "CTO experience" }]);
 
   return (
     <main id="main" className="px-pad pt-[14vh] pb-24">
@@ -28,17 +20,17 @@ export default function FractionalCtoPage() {
 
       <header>
         <h1 className="max-w-[12em] font-display text-[clamp(52px,8.6vw,150px)] leading-[0.9] font-extrabold tracking-[-0.045em]">
-          <span className={`${kicker} mb-4 block leading-normal font-normal tracking-[0.15em]`}>Fractional CTO · AI CTO</span>
-          A CTO when you need one<span className="text-accent">.</span>{" "}
-          <span className="text-muted">Before you need a full-time one.</span>
+          <span className={`${kicker} mb-4 block leading-normal font-normal tracking-[0.15em]`}>CTO experience</span>
+          Six companies, one job<span className="text-accent">.</span>{" "}
+          <span className="text-muted">Make the technology move the business.</span>
         </h1>
         <div className="mt-10 grid gap-8 lg:grid-cols-12 lg:items-end">
           <p className="max-w-[30em] text-[clamp(19px,1.7vw,26px)] leading-snug lg:col-span-7">
-            I&apos;ve been a CTO, an interim CTO and a business co-owner. I help startups and growing businesses adopt agentic engineering: teams that ship faster with AI agents, with the review, testing and guardrails that keep it safe.
+            I&apos;ve been a CTO, an interim CTO and a business co-owner: setting the technology direction, hiring and leading the team, and shipping. Today that means agentic engineering: teams that ship faster with AI agents, with the review, testing and guardrails that keep it safe.
           </p>
           <div className="flex flex-wrap gap-3 lg:col-span-5 lg:justify-end">
-            <Link href="/#contact" className="rounded-full bg-accent px-6 py-3.5 font-semibold text-ink transition-transform hover:-translate-y-0.5 focus-visible:-translate-y-0.5">Start a conversation</Link>
-            <Link href="/projects" className="rounded-full border-2 border-paper px-6 py-3 font-semibold transition-transform hover:-translate-y-0.5 focus-visible:-translate-y-0.5">See the work</Link>
+            <Link href="/projects" className="rounded-full bg-accent px-6 py-3.5 font-semibold text-ink transition-transform hover:-translate-y-0.5 focus-visible:-translate-y-0.5">See the work</Link>
+            <Link href="/experience" className="rounded-full border-2 border-paper px-6 py-3 font-semibold transition-transform hover:-translate-y-0.5 focus-visible:-translate-y-0.5">Full experience</Link>
           </div>
         </div>
       </header>
@@ -117,9 +109,9 @@ export default function FractionalCtoPage() {
         <h2 id="start" className={h2}>
           Tell me what you&apos;re building<span className="text-accent">.</span>
         </h2>
-        <p className="mt-5 max-w-[34em] text-lg text-muted">And where the team is stuck. I&apos;ll tell you honestly whether a fractional CTO is the right fit.</p>
+        <p className="mt-5 max-w-[34em] text-lg text-muted">And where the team is stuck. I&apos;m always happy to compare notes.</p>
         <div className="mt-8 flex flex-wrap gap-3">
-          <Link href="/#contact" className="rounded-full bg-accent px-6 py-3.5 font-semibold text-ink transition-transform hover:-translate-y-0.5 focus-visible:-translate-y-0.5">Start a conversation</Link>
+          <Link href="/#contact" className="rounded-full bg-accent px-6 py-3.5 font-semibold text-ink transition-transform hover:-translate-y-0.5 focus-visible:-translate-y-0.5">Get in touch</Link>
           <a href="https://www.linkedin.com/in/jonathansanchez199/" rel="me noopener" className="rounded-full border-2 border-paper px-6 py-3 font-semibold transition-transform hover:-translate-y-0.5 focus-visible:-translate-y-0.5">Message me on LinkedIn</a>
         </div>
       </section>
