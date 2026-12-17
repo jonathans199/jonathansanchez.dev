@@ -36,6 +36,7 @@ npm run lint
 | `src/lib/projects.ts` | Loads and validates projects at build time; a bad field or missing image fails the build with the file name |
 | `content/blog/<slug>.md` | One file per post; code is highlighted at build time with Shiki. Images must be real files in `public/` |
 | `content/experience.ts` | Jobs for the home sequencer and `/experience` |
+| `content/fractional.ts` | Companies, results and offer for `/fractional-cto`; listed without dates on purpose |
 | `src/app/api/contact/route.ts` | Contact form: Turnstile check, then Resend. Needs `RESEND_API_KEY`, `CF_TURNSTILE_SECRET_KEY`, `NEXT_PUBLIC_CF_TURNSTILE_SITE_KEY` |
 
 ## Adding a project
@@ -52,7 +53,7 @@ npm run lint
 - **Keep old URLs working:** `/projects/[slug]`, `/blog/[slug]` and `/privacy-policy` must not change. Add a redirect in `next.config.ts` for anything removed.
 - **SEO:** all text in server HTML, one `h1` per page, real text never baked into images.
 - **Accessibility:** WCAG 2.2 AA, every hover has a focus equivalent, respect `prefers-reduced-motion`.
-- **No concurrent CTO roles by name:** CTO work done while Jonathan is employed elsewhere appears only as the unnamed "Fractional CTO" block on /experience. Never add those company names or dates to pages, project files or commit messages; see `docs/redesign/01-positioning.md`.
+- **Fractional CTO roles carry no dates:** CTO work done while Jonathan is employed elsewhere is listed by name only on `/fractional-cto` (`content/fractional.ts`), without dates or "current". Never add those roles to `content/experience.ts`, the home timeline, or any dated text; see `docs/redesign/01-positioning.md`.
 - **Facts about Jonathan** come only from `docs/redesign/01-positioning.md` or from him. Never invent results.
 - Code comments: one line. Never leave a `catch` empty.
 - No AI attribution in commits, PRs or comments. Do not commit, push or deploy without Jonathan's OK.

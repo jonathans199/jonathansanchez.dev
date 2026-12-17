@@ -14,6 +14,7 @@ export const site = {
 export const nav = [
   { href: "/projects", label: "Work" },
   { href: "/experience", label: "Experience" },
+  { href: "/fractional-cto", label: "Fractional CTO", wideOnly: true },
   { href: "/tech", label: "Tech" },
   { href: "/blog", label: "Blog", desktopOnly: true },
 ];

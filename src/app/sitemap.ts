@@ -4,7 +4,7 @@ import { getProjects, getTechUsage } from "@/lib/projects";
 import { site } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const pages = ["", "/projects", "/experience", "/tech", "/collaborations", "/blog", "/community", "/drum-machine", "/privacy-policy"];
+  const pages = ["", "/projects", "/experience", "/fractional-cto", "/tech", "/collaborations", "/blog", "/community", "/drum-machine", "/privacy-policy"];
   return [
     ...pages.map((p) => ({ url: `${site.url}${p}` })),
     ...getProjects().map((p) => ({ url: `${site.url}/projects/${p.slug}` })),

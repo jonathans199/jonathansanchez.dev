@@ -13,7 +13,7 @@ export function Dock() {
         JS
       </Link>
       {nav.map((n) => (
-        <Link key={n.href} href={n.href} className={`${item} ${n.desktopOnly ? "hidden md:inline" : ""}`}>
+        <Link key={n.href} href={n.href} className={`${item} ${n.desktopOnly ? "hidden md:inline" : ""} ${n.wideOnly ? "hidden lg:inline" : ""}`}>
           {n.label}
         </Link>
       ))}

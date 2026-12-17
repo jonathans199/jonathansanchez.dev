@@ -57,7 +57,7 @@ export default function ExperiencePage() {
         })}
       </ol>
 
-      {/* Fractional work is listed without company names or dates on purpose */}
+      {/* Fractional roles are named only on /fractional-cto, never with dates */}
       <section aria-labelledby="fractional" className="mt-20 grid gap-6 md:grid-cols-[9rem_minmax(0,1fr)] md:gap-x-10">
         <h2 id="fractional" className="font-pixel text-2xl leading-tight tracking-[0.15em] text-accent uppercase">Fractional CTO</h2>
         <div>
@@ -65,7 +65,7 @@ export default function ExperiencePage() {
             Hands-on technology leadership for startups and growing businesses.
           </p>
           <p className="mt-4 max-w-[36em] text-lg text-muted">
-            Company names and details on request. I was also interim CTO at Bundle IQ, an AI knowledge platform.
+            <Link href="/fractional-cto" className="text-paper underline underline-offset-4 hover:text-accent">See the companies and how I work</Link>.
           </p>
         </div>
       </section>
