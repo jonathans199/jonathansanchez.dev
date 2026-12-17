@@ -52,6 +52,7 @@ npm run lint
 - **Keep old URLs working:** `/projects/[slug]`, `/blog/[slug]` and `/privacy-policy` must not change. Add a redirect in `next.config.ts` for anything removed.
 - **SEO:** all text in server HTML, one `h1` per page, real text never baked into images.
 - **Accessibility:** WCAG 2.2 AA, every hover has a focus equivalent, respect `prefers-reduced-motion`.
+- **No concurrent CTO roles by name:** CTO work done while Jonathan is employed elsewhere appears only as the unnamed "Fractional CTO" block on /experience. Never add those company names or dates to pages, project files or commit messages; see `docs/redesign/01-positioning.md`.
 - **Facts about Jonathan** come only from `docs/redesign/01-positioning.md` or from him. Never invent results.
 - Code comments: one line. Never leave a `catch` empty.
 - No AI attribution in commits, PRs or comments. Do not commit, push or deploy without Jonathan's OK.
