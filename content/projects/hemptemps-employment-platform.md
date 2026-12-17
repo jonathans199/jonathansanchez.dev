@@ -14,7 +14,7 @@ tech:
   - "AWS"
   - "Tailwind CSS"
   - "Vercel"
-image: "/img/hemptemps.jpeg"
+image: "/img/hemptemps.webp"
 features:
   - "Job Posting & Discovery Platform"
   - "Geo-Fenced Time Clock System"
