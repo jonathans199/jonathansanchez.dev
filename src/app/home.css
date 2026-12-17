@@ -13,7 +13,7 @@
 .home .lead { position: absolute; z-index: 3; left: var(--pad); top: clamp(24px, 4vh, 44px); font: 400 clamp(19px, 1.6vw, 26px)/1.25 var(--sans); letter-spacing: 0; max-width: 13em; }
 .home .big { position: absolute; left: var(--pad); right: var(--pad); font-size: 11.6vw; line-height: .86; letter-spacing: -.03em; white-space: nowrap; }
 .home .back { z-index: 1; top: 21vh; display: flex; justify-content: space-between; }
-.home .front { z-index: 3; top: calc(21vh + 18.5vw); text-align: center; font-size: 12.6vw; }
+.home .front { z-index: 3; top: calc(21vh + 18.5vw); text-align: center; font-size: 9.6vw; }
 .home .front em { font-style: normal; color: var(--accent); }
 .home .sub { position: absolute; z-index: 3; right: var(--pad); top: clamp(24px, 4vh, 44px); max-width: 17em; font-size: clamp(17px, 1.3vw, 21px); line-height: 1.35; color: var(--muted); }
 
@@ -140,7 +140,7 @@
   .home .lead { top: 18px; max-width: 14em; font-size: 17px; }
   .home .back { top: auto; bottom: calc(208px + 13.6vw); display: block; z-index: 3; }
   .home .big { font-size: 14.6vw; line-height: .95; }
-  .home .front { top: auto; bottom: 208px; text-align: left; font-size: 12.9vw; }
+  .home .front { top: auto; bottom: 208px; text-align: left; font-size: 9.1vw; }
   .home .num { font-size: 41vw; }
   .home .cap br, .home .end h2 br { display: none; }
   .home .end h2 { font-size: 11.4vw; }

@@ -61,12 +61,12 @@ export default function Home() {
       <section className="hero">
         <HeroPads />
         <h1>
-          <span className="lead">Jonathan Sanchez is an engineering leader who</span>{" "}
+          <span className="lead">Jonathan Sanchez is an engineer who</span>{" "}
           <span className="big back">
-            <span>builds</span> <span>teams</span>
+            <span>leads</span> <span>teams</span>
           </span>{" "}
           <span className="big front">
-            <span className="sr-only">and </span>ships with <em>AI</em>.
+            <span className="sr-only">and </span>ships with <em>AI agents</em>.
           </span>
         </h1>
         <Image
@@ -79,7 +79,7 @@ export default function Home() {
           preload
           fetchPriority="high"
         />
-        <p className="sub">Former CTO and business co-owner. AI agents for speed; review, testing and guardrails for safety.</p>
+        <p className="sub">Former CTO and business co-owner. Faster delivery, with the review, testing and guardrails that keep it safe.</p>
       </section>
 
       <Proof stats={stats} />
