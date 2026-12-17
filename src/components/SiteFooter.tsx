@@ -23,8 +23,8 @@ export function SiteFooter() {
         </ul>
       </div>
       <p className="mt-12 text-sm">
-        Designed after the Roland TR-909, the 80s drum machine: step pads, pixel readouts and a steady tempo.{" "}
-        <Link href="/drum-machine" className="underline underline-offset-4 hover:text-paper">Play the real one</Link>.
+        Designed to look like a real drum machine, the Roland TR-909, with pads you can press to make a beat.{" "}
+        <Link href="/drum-machine" className="underline underline-offset-4 hover:text-paper">Make one now</Link>.
       </p>
       <p className="mt-3 text-sm">© {new Date().getFullYear()} {site.name}</p>
     </footer>
