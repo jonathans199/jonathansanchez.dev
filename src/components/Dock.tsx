@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { nav } from "@/lib/site";
+import { MoreMenu } from "./MoreMenu";
 
 const item = "rounded-full px-[11px] py-2.5 transition-colors hover:bg-white/10 md:px-4 md:py-[9px]";
 
@@ -17,6 +18,7 @@ export function Dock() {
           {n.label}
         </Link>
       ))}
+      <MoreMenu className={item} />
       <Link href="/#contact" className="rounded-full bg-accent px-[11px] py-2.5 font-semibold text-ink md:px-4 md:py-[9px]">
         Contact
       </Link>
