@@ -5,7 +5,7 @@ import { TechPill } from "@/components/projects/TechPill";
 import { formatDate, getPosts } from "@/lib/blog";
 
 export const metadata: Metadata = pageMeta({
-  title: "Blog",
+  title: "Blog: Engineering Guides and Build Notes",
   description: "Step-by-step guides by Jonathan Sanchez on deploying Node APIs to AWS, Heroku and Vercel, SSL, authentication, React and Swift.",
   path: "/blog",
 });

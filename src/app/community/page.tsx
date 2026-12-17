@@ -4,8 +4,8 @@ import Image from "next/image";
 import Link from "next/link";
 
 export const metadata: Metadata = pageMeta({
-  title: "Community",
-  description: "Jonathan Sanchez founded Syntax Summit and devDive, South Florida developer meetups, and speaks at local tech events.",
+  title: "Community: Meetup Founder, Speaker, Judge",
+  description: "Jonathan Sanchez founded Syntax Summit and devDive, South Florida developer meetups, and was a speaker and hackathon judge at Tech Hub South Florida.",
   path: "/community",
 });
 

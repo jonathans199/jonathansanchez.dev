@@ -5,7 +5,7 @@ import { TECH_KINDS } from "../../../content/tech";
 import { getProjects, getTechUsage } from "@/lib/projects";
 
 export const metadata: Metadata = pageMeta({
-  title: "Tech",
+  title: "Tech Stack: React Native, Next.js, Node.js",
   description: "The technologies Jonathan Sanchez builds with, from React Native and Next.js to Node.js, MongoDB and AWS, with every project that uses each one.",
   path: "/tech",
 });

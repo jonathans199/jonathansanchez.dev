@@ -79,7 +79,7 @@ export default function Home() {
           preload
           fetchPriority="high"
         />
-        <p className="sub">Former CTO and business co-owner, from workforce software to heavy equipment.</p>
+        <p className="sub">Former CTO and business co-owner. Now I lead teams that ship with AI agents, with the review and guardrails that keep it safe.</p>
       </section>
 
       <Proof stats={stats} />

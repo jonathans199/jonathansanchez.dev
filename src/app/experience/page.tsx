@@ -4,8 +4,8 @@ import Link from "next/link";
 import { experience, timeline } from "../../../content/experience";
 
 export const metadata: Metadata = pageMeta({
-  title: "Experience",
-  description: "Jonathan Sanchez's career from Carnival Cruise Lines to CTO and co-owner roles, City Furniture, Boca Code and CYPHER Learning, with a result for every role.",
+  title: "CTO and Engineering Leadership Experience",
+  description: "Two decades in software: CTO and co-owner roles, AI Lead Advocate at City Furniture, mentor to 150+ engineers, and lead engineer at CYPHER Learning.",
   path: "/experience",
 });
 

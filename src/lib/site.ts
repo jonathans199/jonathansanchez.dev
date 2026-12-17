@@ -3,9 +3,9 @@ import type { Metadata } from "next";
 export const site = {
   name: "Jonathan Sanchez",
   url: "https://www.jonathansanchez.dev",
-  title: "Jonathan Sanchez, engineering leader",
+  title: "Jonathan Sanchez | Engineering Leader, Fractional & AI CTO",
   description:
-    "Engineering leader who builds teams and ships products. Former CTO and business co-owner, from workforce software to heavy equipment.",
+    "Engineering leader and fractional AI CTO. Former CTO and co-owner who builds teams that ship faster with AI agents, with the review and guardrails that keep it safe.",
   social: [
     { label: "GitHub", href: "https://github.com/jonathans199" },
     { label: "LinkedIn", href: "https://www.linkedin.com/in/jonathansanchez199/" },

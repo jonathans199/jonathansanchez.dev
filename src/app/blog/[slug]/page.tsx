@@ -78,6 +78,9 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
           </p>
           <h1 className="mt-3 font-display text-[clamp(40px,6.4vw,104px)] leading-[0.95] font-extrabold tracking-[-0.04em] text-balance">{p.title}</h1>
           <p className="mt-6 max-w-[38em] text-[clamp(19px,1.8vw,26px)] leading-snug text-paper/80">{p.description}</p>
+          <p className="mt-6 text-muted">
+            By <Link href="/" className="text-paper hover:text-accent">Jonathan Sanchez</Link>, engineering leader and <Link href="/fractional-cto" className="text-paper underline underline-offset-4 hover:text-accent">fractional CTO</Link>.
+          </p>
         </header>
 
         <div className="mt-12 grid gap-12 lg:mt-16 lg:grid-cols-12">

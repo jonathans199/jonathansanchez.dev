@@ -6,7 +6,7 @@ import { getProjects } from "@/lib/projects";
 
 export const metadata: Metadata = pageMeta({
   title: "Collaborations",
-  description: "Apps and platforms Jonathan Sanchez built together with other teams, agencies and founders.",
+  description: "Apps and platforms Jonathan Sanchez built with other teams, agencies and founders, from race tracking and rentals to e-commerce and mobile apps.",
   path: "/collaborations",
 });
 

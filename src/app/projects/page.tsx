@@ -9,7 +9,7 @@ import { TypeFilter } from "@/components/projects/TypeFilter";
 import { PROJECT_TYPES, getProjects, yearRange } from "@/lib/projects";
 
 export const metadata: Metadata = pageMeta({
-  title: "Work",
+  title: "Work: Apps and Platforms I Built and Led",
   description: "Mobile apps, web platforms, e-commerce and open source built or led by Jonathan Sanchez, with the technology behind each one.",
   path: "/projects",
 });
