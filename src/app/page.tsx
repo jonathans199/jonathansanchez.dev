@@ -83,13 +83,12 @@ export default function Home() {
       />
 
       <section className="off" id="offstage">
-        <Image src="/img/drummer.webp" width={800} height={1279} sizes="(max-width: 800px) 100vw, 58vw" alt="Jonathan Sanchez on stage beside a drum kit, under blue and pink lights" />
+        <Image src="/img/drums.webp" width={800} height={1000} sizes="(max-width: 800px) 90vw, 34vw" alt="Jonathan Sanchez playing his drum kit at an outdoor gig by the ocean" />
         <div className="txt">
           <h2>Off the clock, <br />I keep time. <br /><em>On drums.</em></h2>
           <p>For fun, I play drums in Notorious, a Duran Duran tribute band in South Florida.</p>
           <div className="pills">
             <Link className="pill" href="/drum-machine">Play the drum machine</Link>
-            <a className="pill ghost" href="https://www.notorioustribute.com/">See the band</a>
           </div>
         </div>
       </section>
