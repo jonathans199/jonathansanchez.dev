@@ -17,6 +17,8 @@ const items: Item[] = [
     role: "Director",
     text: "Director at Boca Raton Urban Gardens, a nonprofit that creates and runs community gardens in Boca Raton. Residents rent raised beds, grow their own food and learn together at workshops and workdays.",
     live: "https://www.bocagardens.org/",
+    img: "/img/boca-raton-urban-gardens.webp",
+    alt: "The Boca Raton Urban Gardens website: Where community takes root",
   },
   {
     name: "Syntax Summit",
