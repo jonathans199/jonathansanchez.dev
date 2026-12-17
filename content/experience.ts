@@ -6,7 +6,6 @@ export type Job = {
   end: number | "present";
   cto: boolean;
   result: string;
-  image?: string;
 };
 
 export const timeline = { from: 2005, to: 2026 } as const;
@@ -19,6 +18,6 @@ export const experience: Job[] = [
   { company: "Legacy Research", role: "Full-stack and Mobile Engineer", start: 2018, end: 2021, cto: false, result: "Took the company from no mobile apps to more than seven." },
   { company: "Asoftio", role: "CTO and co-owner", start: 2017, end: 2018, cto: true, result: "Built marketing systems for more than 20,000 users." },
   { company: "ICP Miami & Mexico", role: "CTO and co-owner", start: 2014, end: 2017, cto: true, result: "Grew annual sales from under $500K to $3M." },
-  { company: "Tira.D.Toss", role: "Co-owner", start: 2012, end: 2013, cto: true, result: "Co-owned and ran a Peruvian-Japanese restaurant in Doral, Florida.", image: "/img/tira-d-toss.webp" },
+  { company: "Tira.D.Toss", role: "Co-owner", start: 2012, end: 2013, cto: true, result: "Co-owned and ran a Peruvian-Japanese restaurant in Doral, Florida." },
   { company: "Carnival Cruise Lines", role: "SME and Intranet Administrator", start: 2005, end: 2011, cto: false, result: "Moved the intranet for more than 7,000 employees to SharePoint." },
 ];
