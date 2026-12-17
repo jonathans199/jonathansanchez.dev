@@ -26,6 +26,7 @@ export default function Page() {
         <div>
           <p>Every drum is made live in your browser, the way 80s machines made them: oscillators, filtered noise and a short, hard-cut reverb on the snare.</p>
           <p>I play drums in Notorious, a Duran Duran tribute band, and lead engineering teams the rest of the week. This is where the two meet.</p>
+          <p>It&apos;s also where the whole site comes from. The design borrows from these machines: the career timeline is a step sequencer, the numbers read out like a pixel display, and every page keeps the beat.</p>
           <Link className="pill" href="/">Meet Jonathan</Link>
         </div>
       </section>

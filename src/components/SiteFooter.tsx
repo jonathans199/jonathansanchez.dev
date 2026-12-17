@@ -22,7 +22,11 @@ export function SiteFooter() {
           ))}
         </ul>
       </div>
-      <p className="mt-12 text-sm">© {new Date().getFullYear()} {site.name}</p>
+      <p className="mt-12 text-sm">
+        Designed after the 80s drum machine: step pads, pixel readouts and a steady tempo.{" "}
+        <Link href="/drum-machine" className="underline underline-offset-4 hover:text-paper">Play the real one</Link>.
+      </p>
+      <p className="mt-3 text-sm">© {new Date().getFullYear()} {site.name}</p>
     </footer>
   );
 }
