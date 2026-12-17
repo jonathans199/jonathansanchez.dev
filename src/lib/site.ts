@@ -23,6 +23,7 @@ export const footerNav = [
   ...nav.map(({ href, label }) => ({ href, label })),
   { href: "/collaborations", label: "Collaborations" },
   { href: "/community", label: "Community" },
+  { href: "/projects/react-native-image-gallery-swiper", label: "Packages" },
   { href: "/drum-machine", label: "Drum machine" },
   { href: "/privacy-policy", label: "Privacy policy" },
 ];
