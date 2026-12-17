@@ -30,8 +30,8 @@ const items: Item[] = [
   },
   {
     name: "Tech Hub South Florida",
-    role: "Speaker",
-    text: "Spoke at Tech Hub South Florida on building modern web applications and engineering practices. Engaged with the regional tech community of founders, engineers, and innovators driving South Florida's tech ecosystem.",
+    role: "Speaker and hackathon judge",
+    text: "Judged a Tech Hub South Florida hackathon and spoke on building modern web applications and engineering practices. Engaged with the regional tech community of founders, engineers, and innovators driving South Florida's tech ecosystem.",
     img: "/img/tech-hub-south-florida.webp",
   },
 ];
