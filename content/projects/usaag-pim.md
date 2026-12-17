@@ -30,7 +30,7 @@ features:
   - "Audit Trail & Versioning"
   - "Performance Analytics Dashboard"
 privateCode: true
-featured: 4
+featured: 5
 ---
 
 A sophisticated Product Information Management (PIM) system built specifically for USA AG to handle the complex task of synchronizing product data from multiple vendors and mapping diverse field structures to a unified commerce schema. The system processes thousands of products from various agricultural equipment suppliers, standardizing product information, pricing, inventory levels, and specifications. Built as a monorepo using tRPC for type-safe API communication, the PIM ensures data consistency across the entire USA AG e-commerce ecosystem while providing powerful tools for data validation, transformation, and quality control.

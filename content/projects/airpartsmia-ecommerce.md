@@ -26,7 +26,7 @@ features:
 links:
   live: "https://airpartsmia-com.vercel.app/"
 privateCode: true
-featured: 5
+featured: 6
 ---
 
 AirPartsMia is an aviation parts e-commerce platform connecting aircraft operators, mechanics, and MRO shops with a catalog of FAA-approved certified parts from trusted suppliers worldwide. The site is organized for fast lookup by part number, manufacturer, or keyword and segmented by category — Avionics, Engines, Airframe, and more — backed by a quote request flow for high-value parts and a checkout flow for standard inventory. Built with Next.js for performant search and SEO, deployed on Vercel for global edge delivery, and integrated with backend services for inventory and quoting.

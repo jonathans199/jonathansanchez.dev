@@ -5,13 +5,19 @@ import Link from "next/link";
 
 export const metadata: Metadata = pageMeta({
   title: "Community: Meetup Founder, Speaker, Judge",
-  description: "Jonathan Sanchez founded Syntax Summit and devDive, South Florida developer meetups, and was a speaker and hackathon judge at Tech Hub South Florida.",
+  description: "Jonathan Sanchez founded Syntax Summit and devDive, South Florida developer meetups, and was a speaker and hackathon judge at Tech Hub South Florida. Director at Boca Raton Urban Gardens.",
   path: "/community",
 });
 
 type Item = { name: string; role: string; year?: number; text: string; live?: string; project?: string; img?: string; img2?: string; alt?: string };
 
 const items: Item[] = [
+  {
+    name: "Boca Raton Urban Gardens",
+    role: "Director",
+    text: "Director at Boca Raton Urban Gardens, a nonprofit that creates and runs community gardens in Boca Raton. Residents rent raised beds, grow their own food and learn together at workshops and workdays.",
+    live: "https://www.bocagardens.org/",
+  },
   {
     name: "Syntax Summit",
     role: "Founder",
@@ -48,7 +54,7 @@ export default function CommunityPage() {
           Community<span className="text-accent">.</span>
         </h1>
         <p className="max-w-[24em] text-[clamp(18px,1.6vw,24px)] text-muted lg:col-span-4 lg:pb-3">
-          <span className="text-paper">Meetups I started and stages I&apos;ve stood on.</span> South Florida builds better when developers build together.
+          <span className="text-paper">Meetups I started, stages I&apos;ve stood on and a nonprofit I help lead.</span> South Florida builds better when people build together.
         </p>
       </header>
 

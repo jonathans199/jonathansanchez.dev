@@ -18,7 +18,7 @@ export const proof = [
 ];
 
 export const aiWork = [
-  { title: "A law firm that can ask its own files", text: "A retrieval-based AI assistant for a law firm, built with LangChain." },
+  { title: "Ten AI agents for a law firm", text: "A case assistant, call summaries and eight agents that draft demand letters, lien letters and case reviews for attorney review.", href: "/projects/mccready-law-ai-agents" },
   { title: "Interim CTO at Bundle IQ", text: "An AI knowledge platform: files, docs, email and video turned into cited answers." },
   { title: "AI Lead Advocate at City Furniture", text: "Senior Software Engineer and the company's AI lead advocate." },
 ];

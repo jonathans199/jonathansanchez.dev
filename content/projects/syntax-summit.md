@@ -22,7 +22,7 @@ features:
   - "Mobile-Responsive Design"
 links:
   live: "https://www.syntaxsummit.com/"
-featured: 6
+featured: 7
 ---
 
 Syntax Summit is the official website for a monthly hands-on developer workshop and meetup serving the South Florida tech community. The platform showcases upcoming and past events, presenter profiles, and provides a sign-in flow for community members. Built to support a community-driven organization that brings developers of all levels together for collaborative, skills-based learning, with workshops on topics ranging from vector search to modern web frameworks. The site emphasizes community engagement with social links and a connection point to the active Slack community.

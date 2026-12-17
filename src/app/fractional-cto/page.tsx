@@ -77,7 +77,7 @@ export default function FractionalCtoPage() {
             <li key={a.title} className="grid grid-cols-[3rem_1fr] gap-4 border-t border-line pt-6">
               <span aria-hidden className="font-pixel text-3xl text-accent-2">{String(i + 1).padStart(2, "0")}</span>
               <div>
-                <h3 className="font-display text-[clamp(24px,2.4vw,36px)] leading-tight font-extrabold tracking-[-0.02em]">{a.title}</h3>
+                <h3 className="font-display text-[clamp(24px,2.4vw,36px)] leading-tight font-extrabold tracking-[-0.02em]">{a.href ? <Link href={a.href} className="hover:text-accent focus-visible:text-accent">{a.title}</Link> : a.title}</h3>
                 <p className="mt-2 text-muted">{a.text}</p>
               </div>
             </li>

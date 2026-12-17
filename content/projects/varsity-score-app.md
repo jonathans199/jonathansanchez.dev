@@ -29,7 +29,7 @@ links:
   live: "https://www.varsityscoreapp.com/"
   ios: "https://apps.apple.com/us/app/varsity-score-stream-score/id6755207503"
 privateCode: true
-featured: 2
+featured: 3
 ---
 
 Varsity Score is a cross-platform mobile app that turns a phone or tablet into a complete game-day toolkit for youth and high school sports. Users can record matches with a live, on-screen scoreboard overlay, track set/score state for each team, and share or live-stream the action with family and fans. The app is built with Expo + React Native for unified iOS/Android delivery, with a Node.js API powering account, livestream, and game data services. Designed for volleyball-first workflows with an architecture that extends to additional sports.

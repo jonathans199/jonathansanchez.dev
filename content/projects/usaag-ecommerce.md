@@ -32,7 +32,7 @@ features:
 links:
   live: "https://www.usaag.com/"
 privateCode: true
-featured: 3
+featured: 4
 ---
 
 USA AG is a cutting-edge e-commerce platform designed specifically for commercial agriculture and cultivation. The platform serves as a comprehensive marketplace for professional growers, offering everything from LED grow lights and hydroponic systems to nutrients, fertigation equipment, and HVAC systems. Built with the "Farmers United" mission, the platform connects agricultural professionals with transparent pricing, cutting-edge technology, and expert support. Features include automated nutrient delivery systems, precision agriculture tools, facility buildout services, and complete installation support with rebate programs. The platform integrates with multiple vendor APIs through a Ruby on Rails backend system to pull real-time product data, pricing, and inventory information.

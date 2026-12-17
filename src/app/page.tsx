@@ -47,7 +47,7 @@ const stats: Stat[] = [
 ];
 
 const cases: { art: ArtName; title: ReactNode; label: string; text: string; href: string }[] = [
-  { art: "search", title: "A law firm that can ask its own files", label: "law firm AI assistant", text: "A retrieval-based AI assistant for a law firm, built with LangChain.", href: "/projects" },
+  { art: "search", title: "Ten AI agents for a law firm", label: "McCready Law AI agents", text: "A case assistant, call summaries and eight agents that draft demand letters, lien letters and case reviews, each checked by an attorney.", href: "/projects/mccready-law-ai-agents" },
   { art: "double", title: <>Twice the catalog, <br />half the time</>, label: "City Furniture", text: "Led the Akeneo PIM rollout at City Furniture. Product enrichment time fell 50% while the catalog doubled.", href: "/projects" },
   { art: "shifts", title: "A workforce, in sync", label: "HempTemps", text: "CTO of HempTemps. Set the platform strategy, built the product, and hired and mentored the team behind it.", href: "/projects/hemptemps-employment-platform" },
 ];
