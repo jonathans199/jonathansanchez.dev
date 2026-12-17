@@ -2,6 +2,9 @@ import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { experience, timeline } from "../../content/experience";
+
+const WORDS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen"];
+const trackWord = (n: number) => WORDS[n] ?? String(n);
 import { CaseArt, type ArtName } from "@/components/home/CaseArt";
 import { Career } from "@/components/home/Career";
 import { HeroPads } from "@/components/home/HeroPads";
@@ -75,7 +78,7 @@ export default function Home() {
         jobs={experience}
         from={timeline.from}
         to={timeline.to}
-        heading={<h2>Two decades, <br />nine tracks.</h2>}
+        heading={<h2>Two decades, <br />{trackWord(experience.length)} tracks.</h2>}
         note={<>Every lit step is a year on the job. Tracks in <span className="key" aria-hidden="true" /><span className="sr-only">the second accent colour</span> are businesses I ran as CTO or owner.</>}
       />
 

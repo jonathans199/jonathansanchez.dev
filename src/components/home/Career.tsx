@@ -42,7 +42,7 @@ export function Career({ jobs, from, to, heading, note }: Props) {
       const off = n % 2 === 1;
       const t = ac.currentTime + 0.03;
       jobs.forEach((j, k) => {
-        if (lit(j, y) && (!off || k === 0)) hit(voice[k] ?? "rim", t);
+        if (lit(j, y) && (!off || k === 0)) hit(voice[k % voice.length], t);
       });
       if (!off) hit("kick", t);
       setBeat({ y, off });
