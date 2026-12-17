@@ -36,12 +36,17 @@ npm run lint
 | `src/lib/projects.ts` | Loads and validates projects at build time; a bad field or missing image fails the build with the file name |
 | `content/blog/<slug>.md` | One file per post; code is highlighted at build time with Shiki. Images must be real files in `public/` |
 | `content/experience.ts` | Jobs for the home sequencer and `/experience` |
+| `content/certifications.ts` | Certifications listed on `/experience` and in the home page's Person data; dated ones sort newest first |
 | `content/fractional.ts` | Companies, results and offer for `/cto-experience`; listed without dates on purpose |
 | `src/app/api/contact/route.ts` | Contact form: Turnstile check, then Resend. Needs `RESEND_API_KEY`, `CF_TURNSTILE_SECRET_KEY`, `NEXT_PUBLIC_CF_TURNSTILE_SITE_KEY` |
 
 ## Adding a project
 
 `npm run new:project` asks six questions and writes the file. Optional fields: `tagline`, `image` (path in `public/`), `features`, `links` (`live`, `ios`, `android`, `github`, `npm`), `role`, `privateCode`, `collaboration: true` (lists it on /collaborations) with optional `partner: "<team>"`, and `featured: <n>` to show it in "Selected" at position n. Types: Mobile app, Web app, E-commerce, Website, Open source, Design.
+
+## Adding a certification
+
+Add one line to `content/certifications.ts`: `name`, `issuer`, and optionally `year` and `url` (a public verify link, which shows a "Verify" link).
 
 ## Adding a post
 

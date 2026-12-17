@@ -33,11 +33,13 @@ const profile = {
       jobTitle: "Engineering leader",
       description: site.description,
       knowsAbout: ["Engineering leadership", "Agentic engineering", "AI agents", "AI product development", "Retrieval-augmented generation", "LangChain", "React Native", "Next.js", "Node.js", "TypeScript", "AWS", "Product information management", "E-commerce"],
+      hasCredential: certifications.map((c) => ({ "@type": "EducationalOccupationalCredential", name: c.name, recognizedBy: { "@type": "Organization", name: c.issuer } })),
       knowsLanguage: ["English", "Spanish"],
       sameAs: site.social.map((s) => s.href),
     },
   ],
 };
+import { certifications } from "../../content/certifications";
 import "./home.css";
 
 const stats: Stat[] = [
