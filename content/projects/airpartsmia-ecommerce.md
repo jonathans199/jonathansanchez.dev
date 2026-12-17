@@ -11,7 +11,7 @@ tech:
   - "Tailwind CSS"
   - "Node.js"
   - "Vercel"
-image: "/img/airpartsmia.png"
+image: "/img/airpartsmia.webp"
 features:
   - "Part Number / Manufacturer Search"
   - "Categorized Parts Catalog (Avionics, Engines, Airframe)"
