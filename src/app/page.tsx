@@ -48,7 +48,7 @@ export default function Home() {
           width={1086}
           height={1448}
           alt="Jonathan Sanchez in a dark coat, looking to the side"
-          sizes="(max-width: 800px) 112vw, (max-width: 1143px) 560px, 49vw"
+          sizes="(max-width: 800px) 92vw, (max-width: 1222px) 440px, 36vw"
           preload
           fetchPriority="high"
         />
