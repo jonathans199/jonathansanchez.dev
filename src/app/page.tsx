@@ -41,7 +41,7 @@ const profile = {
 import "./home.css";
 
 const stats: Stat[] = [
-  { from: 0, to: 45, fmt: "pctPlus", caption: <>Less time and cost per mobile release at CYPHER Learning. <br />US and international teams, on an LMS used by millions.</> },
+  { from: 0, to: 2, fmt: "millions", caption: <>Monthly users on CYPHER Learning, an AI learning platform. <br />I lead a team of 10 across the US, Romania and India.</> },
   { from: 500, to: 3000, fmt: "money", caption: <>Annual sales at ICP, up from under $500K. <br />Co-owner and CTO.</> },
   { from: 0, to: 60, fmt: "pct", caption: <>Online sales growth at City Furniture, <br />helped by the catalog platform I led.</> },
   { from: 0, to: 150, fmt: "plus", caption: <>Engineers mentored at Boca Code, <br />across 12 cohorts.</> },

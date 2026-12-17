@@ -3,13 +3,14 @@
 import { type ReactNode, useEffect, useRef } from "react";
 import { clamp, colors, fit, onRedraw, prefersCalm, rnd } from "./canvas";
 
-export type Stat = { from: number; to: number; fmt: "money" | "plus" | "pct" | "pctPlus"; caption: ReactNode };
+export type Stat = { from: number; to: number; fmt: "money" | "plus" | "pct" | "pctPlus" | "millions"; caption: ReactNode };
 
 const format = {
   money: (v: number) => (v >= 1000 ? "$" + (v / 1000).toFixed(v >= 2995 ? 0 : 1) + "M" : "$" + Math.round(v) + "K"),
   plus: (v: number) => Math.round(v) + (v > 0 ? "+" : ""),
   pct: (v: number) => Math.round(v) + "%",
   pctPlus: (v: number) => Math.round(v) + "%" + (v > 0 ? "+" : ""),
+  millions: (v: number) => Math.round(v * 10) / 10 + "M",
 };
 
 // Results: scrolling counts each number up while the grid behind it fills
