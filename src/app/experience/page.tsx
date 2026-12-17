@@ -32,8 +32,8 @@ export default function ExperiencePage() {
         {experience.map((j) => {
           const end = j.end === "present" ? timeline.to : j.end;
           return (
-            <li key={j.company} className="grid gap-x-10 gap-y-4 border-b border-line py-8 md:grid-cols-[9rem_minmax(0,1fr)] lg:grid-cols-[9rem_minmax(0,1fr)_minmax(0,24rem)] lg:items-center">
-              <p className="font-display text-xl text-muted tabular-nums">
+            <li key={j.company} className="grid gap-x-10 gap-y-4 border-b border-line py-8 md:grid-cols-[9rem_minmax(0,1fr)] lg:grid-cols-[9rem_minmax(0,1fr)_minmax(0,24rem)] lg:items-start">
+              <p className="font-display text-xl text-muted tabular-nums lg:pt-4">
                 {j.start}
                 <span aria-hidden> – </span>
                 <span className="sr-only"> to </span>
@@ -46,8 +46,18 @@ export default function ExperiencePage() {
                   {j.cto && j.role !== "CTO" && <span className="ml-3 inline-block rounded-full bg-accent-2 px-2.5 py-0.5 align-middle text-xs font-semibold tracking-wider text-ink uppercase">{j.role.includes("CTO") ? "CTO" : "Owner"}</span>}
                 </p>
                 <p className="mt-2 max-w-[36em] text-muted">{j.result}</p>
+                {j.highlights && (
+                  <ul className="mt-4 grid max-w-[40em] gap-2 text-[15px] text-muted/90">
+                    {j.highlights.map((h) => (
+                      <li key={h} className="flex gap-3">
+                        <span aria-hidden className="mt-[0.55em] size-1.5 shrink-0 bg-accent" />
+                        {h}
+                      </li>
+                    ))}
+                  </ul>
+                )}
               </div>
-              <div aria-hidden className="grid grid-cols-[repeat(22,1fr)] gap-[3px] md:col-start-2 lg:col-start-auto">
+              <div aria-hidden className="grid grid-cols-[repeat(22,1fr)] gap-[3px] md:col-start-2 lg:col-start-auto lg:pt-6">
                 {years.map((y) => (
                   <span key={y} className={`aspect-square rounded-[2px] ${y >= j.start && y <= end ? (j.cto ? "bg-accent-2" : "bg-accent") : "bg-panel"}`} />
                 ))}
