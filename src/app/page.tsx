@@ -88,7 +88,7 @@ export default function Home() {
           <h2>Off the clock, <br />I keep time. <br /><em>On drums.</em></h2>
           <p>For fun, I play drums in Notorious, a Duran Duran tribute band in South Florida.</p>
           <div className="pills">
-            <Link className="pill" href="/drum-machine">Play the drum machine</Link>
+            <Link className="pill" href="/drum-machine">Play on my drum machine</Link>
           </div>
         </div>
       </section>

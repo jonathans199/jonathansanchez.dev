@@ -77,8 +77,9 @@
 .home .more small { display: block; font: 400 17px/1.5 var(--sans); letter-spacing: 0; color: var(--muted); margin-bottom: 4px; }
 
 /* Offstage */
-.home .off { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 110px); align-items: center; padding: 14vh var(--pad); }
-.home .off img { order: 2; width: 100%; height: auto; max-height: 76vh; object-fit: cover; border-radius: 18px; }
+.home .off { position: relative; display: grid; align-items: center; min-height: min(96vh, 1040px); padding: 12vh var(--pad); overflow: hidden; }
+.home .off img { position: absolute; top: 0; right: 0; width: 62vw; height: 100%; object-fit: cover; object-position: 50% 30%; -webkit-mask: linear-gradient(90deg, transparent, #000 38%), linear-gradient(transparent, #000 16%, #000 78%, transparent); -webkit-mask-composite: source-in; mask: linear-gradient(90deg, transparent, #000 38%), linear-gradient(transparent, #000 16%, #000 78%, transparent); mask-composite: intersect; }
+.home .off .txt { position: relative; max-width: 44vw; }
 .home .off h2 { font-size: clamp(44px, 5.6vw, 100px); }
 .home .off em { font-style: normal; color: var(--accent-2); }
 .home .off p { font-size: clamp(18px, 1.5vw, 24px); margin: 30px 0 26px; max-width: 22em; }
@@ -152,8 +153,9 @@
   .home .trk b { grid-column: 1 / -1; margin-bottom: 4px; }
   .home .trk i { height: 28px; border-radius: 2px; }
   .home .more dl { grid-template-columns: 1fr; }
-  .home .off { grid-template-columns: 1fr; padding-block: 12vh; }
-  .home .off img { order: 0; max-width: 440px; max-height: none; }
+  .home .off { min-height: 0; padding-top: 0; }
+  .home .off img { position: relative; max-width: none; width: calc(100% + 2 * var(--pad)); height: auto; aspect-ratio: 4 / 5; margin: 0 calc(-1 * var(--pad)) -18vw; -webkit-mask: linear-gradient(#000 55%, transparent); mask: linear-gradient(#000 55%, transparent); }
+  .home .off .txt { max-width: none; }
   .home .end { min-height: 86svh; }
   .home .end .word { bottom: 70px; }
   .home .end { padding-bottom: calc(25vw + 70px + 40px); }
