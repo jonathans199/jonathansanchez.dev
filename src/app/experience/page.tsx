@@ -10,8 +10,6 @@ export const metadata: Metadata = {
 
 const years = Array.from({ length: timeline.to - timeline.from + 1 }, (_, i) => timeline.from + i);
 
-// Other CTO roles Jonathan has confirmed; dates and results still to come
-const moreCto = ["Bundle IQ (interim)"];
 
 export default function ExperiencePage() {
   const cto = experience.filter((j) => j.role.includes("CTO")).length;
@@ -59,13 +57,17 @@ export default function ExperiencePage() {
         })}
       </ol>
 
-      <section aria-labelledby="more-cto" className="mt-20 grid gap-6 md:grid-cols-[9rem_minmax(0,1fr)] md:gap-x-10">
-        <h2 id="more-cto" className="font-pixel text-2xl tracking-[0.15em] text-accent uppercase">Also CTO</h2>
-        <ul className="flex flex-wrap gap-x-8 gap-y-2">
-          {moreCto.map((c) => (
-            <li key={c} className="font-display text-[clamp(28px,3vw,44px)] font-extrabold tracking-[-0.03em]">{c}</li>
-          ))}
-        </ul>
+      {/* Fractional work is listed without company names or dates on purpose */}
+      <section aria-labelledby="fractional" className="mt-20 grid gap-6 md:grid-cols-[9rem_minmax(0,1fr)] md:gap-x-10">
+        <h2 id="fractional" className="font-pixel text-2xl leading-tight tracking-[0.15em] text-accent uppercase">Fractional CTO</h2>
+        <div>
+          <p className="max-w-[22em] font-display text-[clamp(28px,3vw,44px)] leading-[1.05] font-extrabold tracking-[-0.03em]">
+            Hands-on technology leadership for startups and growing businesses.
+          </p>
+          <p className="mt-4 max-w-[36em] text-lg text-muted">
+            Company names and details on request. I was also interim CTO at Bundle IQ, an AI knowledge platform.
+          </p>
+        </div>
       </section>
 
       <p className="mt-20 text-lg text-muted">
