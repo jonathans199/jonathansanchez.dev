@@ -66,7 +66,7 @@ export default function Home() {
             <span>builds</span> <span>teams</span>
           </span>{" "}
           <span className="big front">
-            <span className="sr-only">and </span>ships products.
+            <span className="sr-only">and </span>ships with <em>AI</em>.
           </span>
         </h1>
         <Image
@@ -79,7 +79,7 @@ export default function Home() {
           preload
           fetchPriority="high"
         />
-        <p className="sub">Former CTO and business co-owner. Now I lead teams that ship with AI agents, with the review and guardrails that keep it safe.</p>
+        <p className="sub">Former CTO and business co-owner. AI agents for speed; review, testing and guardrails for safety.</p>
       </section>
 
       <Proof stats={stats} />

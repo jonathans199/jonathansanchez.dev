@@ -16,7 +16,7 @@ export const site = {
 export const personId = `${site.url}/#person`;
 
 // Link-preview image for pages without their own; a page's openGraph replaces the layout's, so every page sets one
-export const defaultShareImage = { url: "/og.jpg", width: 1200, height: 630, alt: "Jonathan Sanchez, engineering leader and fractional and AI CTO: builds teams, ships products." };
+export const defaultShareImage = { url: "/og.jpg", width: 1200, height: 630, alt: "Jonathan Sanchez, engineering leader and fractional and AI CTO: builds teams and ships with AI." };
 
 type MetaInput = { title: string; description: string; path: string; image?: string; absolute?: boolean; type?: "website" | "article" };
 
