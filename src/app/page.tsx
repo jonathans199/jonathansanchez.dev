@@ -123,9 +123,9 @@ export default function Home() {
       <Belt items={life} />
 
       <section className="end" id="contact">
-        <h2>Need someone to <br />set the tempo?</h2>
+        <h2>Let&apos;s jam.</h2>
         <div className="reach">
-          <p>Tell me what you&apos;re building and where the team is stuck.</p>
+          <p>Building something, or curious how my teams ship with AI agents? Drop me a line.</p>
           <div>
             <ContactForm />
             <p className="alt">

@@ -107,9 +107,9 @@ export default function CtoExperiencePage() {
 
       <section aria-labelledby="start" className="mt-[16vh] border-t border-line pt-14">
         <h2 id="start" className={h2}>
-          Tell me what you&apos;re building<span className="text-accent">.</span>
+          Let&apos;s jam<span className="text-accent">.</span>
         </h2>
-        <p className="mt-5 max-w-[34em] text-lg text-muted">And where the team is stuck. I&apos;m always happy to compare notes.</p>
+        <p className="mt-5 max-w-[34em] text-lg text-muted">Building something, or curious how my teams ship with AI agents? Drop me a line.</p>
         <div className="mt-8 flex flex-wrap gap-3">
           <Link href="/#contact" className="rounded-full bg-accent px-6 py-3.5 font-semibold text-ink transition-transform hover:-translate-y-0.5 focus-visible:-translate-y-0.5">Get in touch</Link>
           <a href="https://www.linkedin.com/in/jonathansanchez199/" rel="me noopener" className="rounded-full border-2 border-paper px-6 py-3 font-semibold transition-transform hover:-translate-y-0.5 focus-visible:-translate-y-0.5">Message me on LinkedIn</a>
