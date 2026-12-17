@@ -7,6 +7,8 @@ export type Certification = {
 };
 
 export const certifications: Certification[] = [
+  { name: "AWS Certified Developer – Associate", issuer: "Amazon Web Services" },
+  { name: "AWS Certified Cloud Practitioner", issuer: "Amazon Web Services" },
   { name: "Full-Stack Web Development", issuer: "Wyncode Academy", year: 2017 },
   { name: "Project Management Certification", issuer: "Florida International University" },
   { name: "MCSA: Microsoft Certified Systems Administrator", issuer: "Microsoft" },
