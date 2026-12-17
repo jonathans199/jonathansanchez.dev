@@ -44,6 +44,11 @@
 .dm-about { max-width: 1320px; margin: 0 auto; padding: 0 var(--pad) 22vh; display: grid; grid-template-columns: 1fr 1fr; gap: 6vw; align-items: start; }
 .dm-about h2 { font-size: clamp(46px, 6.4vw, 110px); }
 .dm-about p { font-size: clamp(18px, 1.5vw, 23px); margin-bottom: 20px; max-width: 28em; }
+.dm-muse { max-width: 1320px; margin: -12vh auto 0; padding: 0 var(--pad) 22vh; }
+.dm-muse img { width: 100%; height: auto; border-radius: 18px; }
+.dm-muse figcaption { margin-top: 14px; font-size: 15px; color: var(--muted); }
+.dm-muse figcaption span { color: var(--paper); }
+.dm-muse a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 .dm .pill { display: inline-block; text-decoration: none; font-weight: 600; font-size: 19px; background: var(--paper); color: var(--ink); padding: 15px 26px; border-radius: 99px; transition: translate .18s; }
 .dm .pill:hover, .dm .pill:focus-visible { translate: 0 -3px; }
 
