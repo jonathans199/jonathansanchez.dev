@@ -11,7 +11,7 @@ tech:
   - "React Navigation"
   - "Node.js"
   - "Firebase"
-image: "/img/writings/varsity-score-hero.png"
+image: "/img/varsity-score.webp"
 features:
   - "Live On-Screen Scoreboard Overlay"
   - "In-App Game Recording"
